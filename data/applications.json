@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-14",
+  "applications": [
+    {
+      "company": "Block",
+      "role": "Software Engineer, Bank Rails (L4)",
+      "job_id": "5505322008",
+      "url": "http://block.xyz/careers/jobs/5505322008?gh_jid=5505322008",
+      "site": "Greenhouse",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 16:45 ET",
+      "applied_by": "Greenhouse Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "MongoDB",
+      "role": "Software Engineer 3, Billing Platform",
+      "job_id": "8435729",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8435729",
+      "site": "Greenhouse",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:21 ET",
+      "applied_by": "Greenhouse Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "MongoDB",
+      "role": "Senior Software Engineer, Atlas Clusters Platform",
+      "job_id": "8463005",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8463005",
+      "site": "Greenhouse",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:20 ET",
+      "applied_by": "Greenhouse Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Ripple",
+      "role": "Senior Software Engineer - Trust Platform",
+      "job_id": "8474326",
+      "url": "https://ripple.com/careers/all-jobs/job/8474326?gh_jid=8474326",
+      "site": "Greenhouse",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:22 ET",
+      "applied_by": "Greenhouse Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Snowflake",
+      "role": "Software Development Engineer",
+      "job_id": "50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+      "url": "https://jobs.ashbyhq.com/snowflake/50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
+      "site": "ashby",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:21 ET",
+      "applied_by": "Lever & Ashby Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Snowflake",
+      "role": "Senio Software Engineer",
+      "job_id": "0feab5e1-6c73-4fe6-818f-22abfc064c14",
+      "url": "https://jobs.ashbyhq.com/snowflake/0feab5e1-6c73-4fe6-818f-22abfc064c14",
+      "site": "ashby",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:22 ET",
+      "applied_by": "Lever & Ashby Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Rula",
+      "role": "Sr. Software Engineer - Patient Experience",
+      "job_id": "846782b9-3eb9-4350-9dcf-d0363dc2cd67",
+      "url": "https://jobs.ashbyhq.com/rula/846782b9-3eb9-4350-9dcf-d0363dc2cd67",
+      "site": "ashby",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:23 ET",
+      "applied_by": "Lever & Ashby Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    }
+  ]
+}
