@@ -520,8 +520,7 @@
       card.className = "result-card";
       const top = document.createElement("div");
       top.className = "result-top";
-      const logo = logoImg(app);
-      if (logo) top.appendChild(logo);
+    top.appendChild(logoImg(app));
       const company = document.createElement("span");
       company.textContent = String(app.company || "").trim() || "—";
       top.appendChild(company);
@@ -550,8 +549,7 @@
     td.title = name;
     const wrap = document.createElement("div");
     wrap.className = "company-cell";
-    const logo = logoImg(app);
-    if (logo) wrap.appendChild(logo);
+    wrap.appendChild(logoImg(app));
     const span = document.createElement("span");
     span.textContent = name;
     wrap.appendChild(span);
@@ -559,18 +557,68 @@
     return td;
   }
 
-  function logoImg(app) {
+  const ATS_HOSTS = [
+    "ashbyhq.com", "lever.co", "greenhouse.io", "myworkdayjobs.com", "workday.com",
+    "smartrecruiters.com", "icims.com", "jobvite.com", "taleo.net", "successfactors.com",
+    "breezy.hr", "recruitee.com", "bamboohr.com", "workable.com", "careerpuck.com",
+    "eightfold.ai", "comeet.co", "pinpointhq.com", "teamtailor.com",
+  ];
+  const COMPANY_DOMAINS = {
+    amplitude: "amplitude.com",
+    snowflake: "snowflake.com",
+    rula: "rula.com",
+    reddit: "reddit.com",
+    "gen digital": "gendigital.com",
+    outset: "outset.ai",
+    lyft: "lyft.com",
+    block: "block.xyz",
+    mongodb: "mongodb.com",
+    ripple: "ripple.com",
+    stripe: "stripe.com",
+  };
+
+  function isAtsHost(hostname) {
+    const host = String(hostname || "").replace(/^www\./, "").toLowerCase();
+    return ATS_HOSTS.some((domain) => host === domain || host.endsWith("." + domain));
+  }
+
+  function logoDomain(app) {
     const href = safeUrl(app.url);
-    if (!href) return null;
     let host = "";
-    try { host = new URL(href).hostname.replace(/^www\./, ""); } catch (e) { return null; }
-    if (!host) return null;
+    try { host = new URL(href).hostname.replace(/^www\./, ""); } catch (e) { /* no url */ }
+    if (host && !isAtsHost(host)) return host;
+    const company = String(app.company || "").trim();
+    if (!company) return host;
+    const mapped = COMPANY_DOMAINS[company.toLowerCase()];
+    if (mapped) return mapped;
+    return company.toLowerCase().replace(/\s+/g, "") + ".com";
+  }
+
+  function logoColor(name) {
+    const colors = ["#2563eb", "#7c3aed", "#db2777", "#ea580c", "#059669", "#0891b2", "#4f46e5", "#b45309"];
+    let hash = 0;
+    const text = String(name || "");
+    for (let i = 0; i < text.length; i++) hash = (hash * 31 + text.charCodeAt(i)) >>> 0;
+    return colors[hash % colors.length];
+  }
+
+  function logoFallback(company) {
+    const mark = document.createElement("span");
+    mark.className = "logo-fallback";
+    mark.textContent = (String(company || "?").trim()[0] || "?").toUpperCase();
+    mark.style.background = logoColor(company);
+    return mark;
+  }
+
+  function logoImg(app) {
+    const domain = logoDomain(app);
+    if (!domain) return logoFallback(app.company);
     const img = document.createElement("img");
-    img.src = "https://www.google.com/s2/favicons?domain=" + encodeURIComponent(host) + "&sz=64";
+    img.src = "https://www.google.com/s2/favicons?domain=" + encodeURIComponent(domain) + "&sz=64";
     img.alt = "";
     img.width = 18;
     img.height = 18;
-    img.addEventListener("error", () => img.remove());
+    img.addEventListener("error", () => img.replaceWith(logoFallback(app.company)));
     return img;
   }
 

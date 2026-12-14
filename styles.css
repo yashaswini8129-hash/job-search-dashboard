@@ -183,7 +183,15 @@ tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.025); }
 tbody tr:hover { background: #1b2740; }
 .sort { border: 0; background: transparent; padding: 0; color: #8b9bb3; cursor: pointer; font-weight: 650; }
 .company-cell { display: flex; align-items: center; gap: 8px; min-width: 0; }
-.company-cell img { width: 18px; height: 18px; border-radius: 4px; flex: none; background: #0f1626; }
+.company-cell img, .logo-fallback { width: 18px; height: 18px; border-radius: 4px; flex: none; background: #0f1626; }
+.logo-fallback {
+  display: inline-grid;
+  place-items: center;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
 .company-cell span { overflow: hidden; text-overflow: ellipsis; }
 td.role-cell, td.empty { white-space: normal; overflow: visible; }
 a.role {
@@ -269,7 +277,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
     gap: 8px;
   }
   .result-top { display: flex; align-items: center; gap: 8px; font-weight: 650; }
-  .result-top img { width: 20px; height: 20px; border-radius: 4px; }
+  .result-top img, .result-top .logo-fallback { width: 20px; height: 20px; border-radius: 4px; font-size: 12px; }
   .result-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
   .tile { min-height: 76px; padding: 12px; }
   .tile b { font-size: 1.6rem; }
