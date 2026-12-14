@@ -3,42 +3,77 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
   <title>Job applications</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="wrap">
-    <div class="title-row">
-      <h1>Job applications</h1>
-      <p class="updated">Last updated <time id="updated">…</time></p>
+  <p id="error" class="error" hidden></p>
+  <section id="stats" class="stats" aria-label="Summary"></section>
+  <div class="layout">
+    <aside class="side">
+      <section class="card" aria-label="Calendar">
+        <div class="card-head">
+          <h2>Calendar</h2>
+          <span class="hint">click a day</span>
+        </div>
+        <div class="presets" id="presets">
+          <button type="button" data-range="today">Today</button>
+          <button type="button" data-range="yesterday">Yesterday</button>
+          <button type="button" data-range="week">Last 7 days</button>
+          <button type="button" data-range="all">All</button>
+        </div>
+        <div class="month-row">
+          <button type="button" id="prev-month" aria-label="Previous month">‹</button>
+          <strong id="month-label">Month</strong>
+          <button type="button" id="next-month" aria-label="Next month">›</button>
+        </div>
+        <div class="dow" aria-hidden="true"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span></div>
+        <div id="cal-grid" class="cal-grid"></div>
+        <div class="range-row">
+          <label>From <input id="from" type="date"></label>
+          <label>To <input id="to" type="date"></label>
+        </div>
+      </section>
+      <section class="card" id="period" aria-label="Selected period"></section>
+      <section class="card" id="chart" aria-label="Submissions per day"></section>
+    </aside>
+    <div class="main">
+      <section class="card">
+        <div class="card-head">
+          <h2>Filters</h2>
+          <button type="button" id="reset" class="text-btn">Reset all</button>
+        </div>
+        <label class="sr" for="search">Search company, role, or job ID</label>
+        <input id="search" type="search" placeholder="Search company, role, or job ID" autocomplete="off">
+        <div id="chips"></div>
+      </section>
+      <section class="card">
+        <div class="card-head">
+          <h2>Results</h2>
+          <span class="spacer"></span>
+          <span id="rowcount" class="hint"></span>
+          <button type="button" id="export" class="export">Export CSV</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th><button type="button" id="sort-date" class="sort">Date <span id="sort-mark">▼</span></button></th>
+                <th>Company</th>
+                <th>Role</th>
+                <th>Job ID</th>
+                <th>Source</th>
+                <th>Applied by</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+      </section>
     </div>
-    <section class="summary" aria-label="Summary">
-      <div class="stat">
-        <span class="num" id="total">–</span>
-        <span class="label">Total submitted</span>
-      </div>
-      <div class="stat">
-        <span class="num" id="today">–</span>
-        <span class="label">Today (ET)</span>
-      </div>
-      <div class="stat sites">
-        <span class="label">By site</span>
-        <div id="sites" class="site-list"></div>
-      </div>
-    </section>
-    <label class="search-label" for="search">Search company, role, or job ID</label>
-    <input id="search" type="search" placeholder="Search company, role, or job ID" autocomplete="off">
-  </header>
-
-  <main class="wrap layout">
-    <nav id="dates" class="dates" aria-label="Dates"></nav>
-    <section>
-      <h2 id="heading">All dates</h2>
-      <p id="error" class="error" hidden></p>
-      <div id="jobs"></div>
-    </section>
-  </main>
-
+  </div>
   <script src="app.js"></script>
 </body>
 </html>
