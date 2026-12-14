@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job applications</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="wrap">
+    <div class="title-row">
+      <h1>Job applications</h1>
+      <p class="updated">Last updated <time id="updated">…</time></p>
+    </div>
+    <section class="summary" aria-label="Summary">
+      <div class="stat">
+        <span class="num" id="total">–</span>
+        <span class="label">Total submitted</span>
+      </div>
+      <div class="stat">
+        <span class="num" id="today">–</span>
+        <span class="label">Today (ET)</span>
+      </div>
+      <div class="stat sites">
+        <span class="label">By site</span>
+        <div id="sites" class="site-list"></div>
+      </div>
+    </section>
+    <label class="search-label" for="search">Search company, role, or job ID</label>
+    <input id="search" type="search" placeholder="Search company, role, or job ID" autocomplete="off">
+  </header>
+
+  <main class="wrap layout">
+    <nav id="dates" class="dates" aria-label="Dates"></nav>
+    <section>
+      <h2 id="heading">All dates</h2>
+      <p id="error" class="error" hidden></p>
+      <div id="jobs"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
