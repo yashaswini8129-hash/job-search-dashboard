@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-14 17:50 ET",
   "applications": [
     {
       "company": "Block",
@@ -50,6 +50,42 @@
       "date": "2026-12-14"
     },
     {
+      "company": "Lyft",
+      "role": "Senior Software Engineer, Rider",
+      "job_id": "8979067002",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8979067002?gh_jid=8979067002",
+      "site": "Greenhouse",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:28 ET",
+      "applied_by": "Greenhouse Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Stripe",
+      "role": "Android Engineer, Terminal, US",
+      "job_id": "8465328",
+      "url": "https://stripe.com/jobs/search?gh_jid=8465328",
+      "site": "Greenhouse",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:26 ET",
+      "applied_by": "Greenhouse Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Reddit",
+      "role": "Senior Android Engineer, Android Platform",
+      "job_id": "8318903",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8318903",
+      "site": "Greenhouse",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:24 ET",
+      "applied_by": "Greenhouse Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
       "company": "Snowflake",
       "role": "Software Development Engineer",
       "job_id": "50618cb1-bd34-4b5b-99b1-dd51a4a3c457",
@@ -81,6 +117,42 @@
       "site": "ashby",
       "status": "Submitted",
       "submitted_at": "2026-12-14 17:23 ET",
+      "applied_by": "Lever & Ashby Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Gen Digital",
+      "role": "Senior Backend Engineer - (Java/Spring Boot)",
+      "job_id": "4de4bdbf-2004-41e9-b041-35b5b105b334",
+      "url": "https://jobs.ashbyhq.com/gen-digital/4de4bdbf-2004-41e9-b041-35b5b105b334",
+      "site": "ashby",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:35 ET",
+      "applied_by": "Lever & Ashby Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Outset",
+      "role": "Frontend Software Engineer",
+      "job_id": "9aa84548-cab6-44b2-8bed-2627f234262f",
+      "url": "https://jobs.ashbyhq.com/outset/9aa84548-cab6-44b2-8bed-2627f234262f",
+      "site": "ashby",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:35 ET",
+      "applied_by": "Lever & Ashby Applier",
+      "reply_status": "",
+      "date": "2026-12-14"
+    },
+    {
+      "company": "Amplitude",
+      "role": "Software Engineer II, Session Replay - Product Engineering",
+      "job_id": "10e009bb-1c27-4e01-8221-a706fc065e58",
+      "url": "https://jobs.ashbyhq.com/amplitude/10e009bb-1c27-4e01-8221-a706fc065e58",
+      "site": "ashby",
+      "status": "Submitted",
+      "submitted_at": "2026-12-14 17:39 ET",
       "applied_by": "Lever & Ashby Applier",
       "reply_status": "",
       "date": "2026-12-14"
