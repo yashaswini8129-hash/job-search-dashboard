@@ -8,12 +8,13 @@
     offer: "Offer",
   };
   const TILES = [
-    ["submitted", "Submitted", "tile-submitted"],
-    ["rejected", "Rejected", "tile-rejected"],
-    ["interview", "Interviews", "tile-interview"],
-    ["assessment", "Assessments", "tile-assessment"],
-    ["offer", "Offers", "tile-offer"],
+    ["submitted", "Submitted", "tile-submitted", "M3 12l18-9-7 18-2.2-8.2L3 12z"],
+    ["rejected", "Rejected", "tile-rejected", "M6 6l12 12M18 6L6 18"],
+    ["interview", "Interviews", "tile-interview", "M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM3 19c.6-2.6 2.6-4 5-4s4.4 1.4 5 4M16 11a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5zM16 15c2.2.2 3.8 1.4 4.4 4"],
+    ["assessment", "Assessments", "tile-assessment", "M8 4h8a2 2 0 0 1 2 2v14l-6-3-6 3V6a2 2 0 0 1 2-2z"],
+    ["offer", "Offers", "tile-offer", "M12 3l2.4 5.2L20 9.2l-4 3.8.9 5.8L12 16.8 7.1 18.8 8 13 4 9.2l5.6-1z"],
   ];
+  const COPY_ICON = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
 
   const els = {
     stats: document.getElementById("stats"),
@@ -27,9 +28,11 @@
     chart: document.getElementById("chart"),
     chips: document.getElementById("chips"),
     rows: document.getElementById("rows"),
+    cards: document.getElementById("cards"),
     rowcount: document.getElementById("rowcount"),
     search: document.getElementById("search"),
     sortMark: document.getElementById("sort-mark"),
+    updated: document.getElementById("updated"),
   };
 
   const state = {
@@ -215,14 +218,19 @@
     const tally = Object.fromEntries(BUCKETS.map((b) => [b, 0]));
     rows.forEach((app) => { tally[bucket(app)] += 1; });
     els.stats.replaceChildren();
-    TILES.forEach(([key, label, cls]) => {
+    TILES.forEach(([key, label, cls, path]) => {
       const tile = document.createElement("article");
       tile.className = "tile " + cls;
+      const icon = document.createElement("div");
+      icon.className = "tile-icon";
+      icon.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="' + path + '" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+      const text = document.createElement("div");
       const num = document.createElement("b");
       num.textContent = String(tally[key]);
       const name = document.createElement("span");
       name.textContent = label;
-      tile.append(num, name);
+      text.append(num, name);
+      tile.append(icon, text);
       els.stats.appendChild(tile);
     });
   }
@@ -278,12 +286,20 @@
     }
     for (let d = 1; d <= count; d++) {
       const iso = y + "-" + String(m + 1).padStart(2, "0") + "-" + String(d).padStart(2, "0");
+      const n = badges.get(iso) || 0;
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.className = "day" + dayClass(iso);
+      const classes = ["day"];
+      if (n) classes.push("has");
+      if (iso === todayET()) classes.push("today");
+      const mark = dayClass(iso).trim();
+      if (mark) classes.push(mark);
+      btn.className = classes.join(" ");
       btn.dataset.date = iso;
-      btn.textContent = String(d);
-      const n = badges.get(iso) || 0;
+      const num = document.createElement("span");
+      num.className = "dnum";
+      num.textContent = String(d);
+      btn.appendChild(num);
       if (n) {
         const badge = document.createElement("span");
         badge.className = "badge";
@@ -335,26 +351,11 @@
     });
   }
 
-  function chartKeys(rows) {
+  function chartKeys() {
     const today = todayET();
-    if (state.range === "week") {
-      const keys = [];
-      for (let i = 6; i >= 0; i--) keys.push(addDays(today, -i));
-      return keys;
-    }
-    if (state.range === "custom" && els.from.value && els.to.value && els.from.value <= els.to.value) {
-      const keys = [];
-      let k = els.from.value;
-      while (k <= els.to.value && keys.length < 31) {
-        keys.push(k);
-        k = addDays(k, 1);
-      }
-      return keys;
-    }
-    if (state.range === "today") return [today];
-    if (state.range === "yesterday") return [addDays(today, -1)];
-    if (state.range === "day" && state.day) return [state.day];
-    return Array.from(new Set(rows.map(dateKey).filter((k) => k !== "unknown"))).sort();
+    const keys = [];
+    for (let i = 13; i >= 0; i--) keys.push(addDays(today, -i));
+    return keys;
   }
 
   function renderChart(rows) {
@@ -362,60 +363,76 @@
     const h = document.createElement("h2");
     h.textContent = "Submissions per day";
     els.chart.appendChild(h);
-    const keys = chartKeys(rows);
+    const keys = chartKeys();
     const counts = new Map();
     rows.forEach((app) => {
       const key = dateKey(app);
       counts.set(key, (counts.get(key) || 0) + 1);
     });
-    if (!keys.length) {
-      const p = document.createElement("p");
-      p.className = "empty";
-      p.textContent = "No submissions in this period.";
-      els.chart.appendChild(p);
-      return;
-    }
-    const max = Math.max(1, ...keys.map((k) => counts.get(k) || 0));
+    const peak = Math.max(0, ...keys.map((k) => counts.get(k) || 0));
+    const max = peak <= 4 ? 4 : Math.ceil(peak / 4) * 4;
     const svgNS = "http://www.w3.org/2000/svg";
     const svg = document.createElementNS(svgNS, "svg");
-    svg.setAttribute("viewBox", "0 0 300 130");
+    svg.setAttribute("viewBox", "0 0 320 168");
     svg.setAttribute("class", "chart-svg");
     svg.setAttribute("role", "img");
-    svg.setAttribute("aria-label", "Submissions per day");
+    svg.setAttribute("aria-label", "Submissions over the last 14 days");
+    const left = 28;
+    const top = 14;
+    const plotW = 284;
+    const plotH = 112;
+    const base = top + plotH;
+    [max, max / 2, 0].forEach((tick) => {
+      const y = base - (tick / max) * plotH;
+      const line = document.createElementNS(svgNS, "line");
+      line.setAttribute("x1", String(left));
+      line.setAttribute("x2", String(left + plotW));
+      line.setAttribute("y1", String(y));
+      line.setAttribute("y2", String(y));
+      line.setAttribute("stroke", "#243049");
+      line.setAttribute("stroke-dasharray", tick === 0 ? "0" : "3 3");
+      svg.appendChild(line);
+      const label = document.createElementNS(svgNS, "text");
+      label.setAttribute("x", "2");
+      label.setAttribute("y", String(y + 3));
+      label.setAttribute("fill", "#8b9bb3");
+      label.setAttribute("font-size", "9");
+      label.textContent = String(Math.round(tick));
+      svg.appendChild(label);
+    });
     const n = keys.length;
-    const gap = n > 14 ? 2 : 6;
-    const left = 8;
-    const barW = Math.max(2, Math.min(36, (284 - gap * Math.max(n - 1, 0)) / n));
+    const gap = 4;
+    const barW = (plotW - gap * (n - 1)) / n;
     keys.forEach((key, i) => {
       const value = counts.get(key) || 0;
-      const bh = Math.round((value / max) * 78);
+      const bh = (value / max) * plotH;
       const x = left + i * (barW + gap);
-      const y = 90 - bh;
-      const rect = document.createElementNS(svgNS, "rect");
-      rect.setAttribute("x", String(x));
-      rect.setAttribute("y", String(y));
-      rect.setAttribute("width", String(barW));
-      rect.setAttribute("height", String(Math.max(bh, value ? 2 : 0)));
-      rect.setAttribute("rx", "3");
-      rect.setAttribute("fill", "#3b82f6");
-      svg.appendChild(rect);
+      const y = base - bh;
       if (value) {
+        const rect = document.createElementNS(svgNS, "rect");
+        rect.setAttribute("x", String(x));
+        rect.setAttribute("y", String(y));
+        rect.setAttribute("width", String(barW));
+        rect.setAttribute("height", String(Math.max(bh, 2)));
+        rect.setAttribute("rx", "2");
+        rect.setAttribute("fill", "#3b82f6");
+        svg.appendChild(rect);
         const label = document.createElementNS(svgNS, "text");
         label.setAttribute("x", String(x + barW / 2));
-        label.setAttribute("y", String(y - 4));
+        label.setAttribute("y", String(y - 3));
         label.setAttribute("text-anchor", "middle");
-        label.setAttribute("fill", "#cbd5e1");
-        label.setAttribute("font-size", "10");
+        label.setAttribute("fill", "#e2e8f0");
+        label.setAttribute("font-size", "9");
         label.textContent = String(value);
         svg.appendChild(label);
       }
       const day = document.createElementNS(svgNS, "text");
       day.setAttribute("x", String(x + barW / 2));
-      day.setAttribute("y", "112");
+      day.setAttribute("y", String(base + 14));
       day.setAttribute("text-anchor", "middle");
       day.setAttribute("fill", "#8b9bb3");
-      day.setAttribute("font-size", "9");
-      day.textContent = shortDate(key).replace(/, \d{4}$/, "");
+      day.setAttribute("font-size", "8");
+      day.textContent = String(Number(key.slice(8)));
       svg.appendChild(day);
     });
     els.chart.appendChild(svg);
@@ -470,13 +487,14 @@
       td.textContent = state.apps.length ? "No applications match." : "No applications yet.";
       tr.appendChild(td);
       els.rows.appendChild(tr);
+      renderCards(rows);
       return;
     }
     rows.forEach((app) => {
       const tr = document.createElement("tr");
       tr.append(
         cell(dateKey(app) === "unknown" ? "—" : shortDate(dateKey(app)).replace(/, \d{4}$/, "")),
-        cell(String(app.company || "").trim() || "—"),
+        companyCell(app),
         roleCell(app),
         idCell(app),
         cell(siteLabel(app.site)),
@@ -485,21 +503,84 @@
       );
       els.rows.appendChild(tr);
     });
+    renderCards(rows);
+  }
+
+  function renderCards(rows) {
+    els.cards.replaceChildren();
+    if (!rows.length) {
+      const p = document.createElement("p");
+      p.className = "empty";
+      p.textContent = state.apps.length ? "No applications match." : "No applications yet.";
+      els.cards.appendChild(p);
+      return;
+    }
+    rows.forEach((app) => {
+      const card = document.createElement("article");
+      card.className = "result-card";
+      const top = document.createElement("div");
+      top.className = "result-top";
+      const logo = logoImg(app);
+      if (logo) top.appendChild(logo);
+      const company = document.createElement("span");
+      company.textContent = String(app.company || "").trim() || "—";
+      top.appendChild(company);
+      const role = roleLink(app);
+      const meta = document.createElement("div");
+      meta.className = "result-meta";
+      meta.append(idPill(app), statusPill(app));
+      const source = document.createElement("div");
+      source.className = "hint";
+      source.textContent = siteLabel(app.site);
+      card.append(top, role, meta, source);
+      els.cards.appendChild(card);
+    });
   }
 
   function cell(text) {
     const td = document.createElement("td");
     td.textContent = text;
+    td.title = text;
     return td;
   }
 
-  function roleCell(app) {
+  function companyCell(app) {
     const td = document.createElement("td");
+    const name = String(app.company || "").trim() || "—";
+    td.title = name;
+    const wrap = document.createElement("div");
+    wrap.className = "company-cell";
+    const logo = logoImg(app);
+    if (logo) wrap.appendChild(logo);
+    const span = document.createElement("span");
+    span.textContent = name;
+    wrap.appendChild(span);
+    td.appendChild(wrap);
+    return td;
+  }
+
+  function logoImg(app) {
+    const href = safeUrl(app.url);
+    if (!href) return null;
+    let host = "";
+    try { host = new URL(href).hostname.replace(/^www\./, ""); } catch (e) { return null; }
+    if (!host) return null;
+    const img = document.createElement("img");
+    img.src = "https://www.google.com/s2/favicons?domain=" + encodeURIComponent(host) + "&sz=64";
+    img.alt = "";
+    img.width = 18;
+    img.height = 18;
+    img.addEventListener("error", () => img.remove());
+    return img;
+  }
+
+  function roleLink(app) {
     const href = safeUrl(app.url);
     const label = String(app.role || "").trim() || "—";
     if (!href) {
-      td.textContent = label;
-      return td;
+      const span = document.createElement("span");
+      span.textContent = label;
+      return span;
     }
     const a = document.createElement("a");
     a.className = "role";
@@ -507,33 +588,77 @@
     a.target = "_blank";
     a.rel = "noopener noreferrer";
     a.textContent = label;
-    td.appendChild(a);
+    a.title = label;
+    return a;
+  }
+
+  function roleCell(app) {
+    const td = document.createElement("td");
+    td.className = "role-cell";
+    td.appendChild(roleLink(app));
     return td;
+  }
+
+  function shortId(id) {
+    return id.length > 8 ? id.slice(0, 8) + "…" : id;
+  }
+
+  function idPill(app) {
+    const id = String(app.job_id || "").trim();
+    const pill = document.createElement("span");
+    pill.className = "id-pill";
+    if (!id) {
+      pill.textContent = "—";
+      return pill;
+    }
+    pill.title = id;
+    const text = document.createElement("span");
+    text.textContent = shortId(id);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "copy";
+    btn.dataset.copy = id;
+    btn.setAttribute("aria-label", "Copy job ID");
+    btn.title = "Copy job ID";
+    btn.innerHTML = COPY_ICON;
+    pill.append(text, btn);
+    return pill;
   }
 
   function idCell(app) {
     const td = document.createElement("td");
-    td.className = "jid";
     const id = String(app.job_id || "").trim();
-    td.append(document.createTextNode(id || "—"));
-    if (id) {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "copy";
-      btn.dataset.copy = id;
-      btn.textContent = "Copy";
-      td.appendChild(btn);
-    }
+    td.title = id;
+    td.appendChild(idPill(app));
     return td;
+  }
+
+  function statusPill(app) {
+    const pill = document.createElement("span");
+    pill.className = "pill pill-" + bucket(app);
+    pill.textContent = statusText(app);
+    return pill;
   }
 
   function statusCell(app) {
     const td = document.createElement("td");
-    const pill = document.createElement("span");
-    pill.className = "pill pill-" + bucket(app);
-    pill.textContent = statusText(app);
-    td.appendChild(pill);
+    td.appendChild(statusPill(app));
     return td;
+  }
+
+  function formatUpdated(value) {
+    const raw = String(value || "").trim();
+    const match = raw.match(/^(\d{4}-\d{2}-\d{2})(?:\s+(\d{1,2}):(\d{2}))?\s*(.*)$/);
+    if (!match) return raw || "Unknown";
+    let text = shortDate(match[1]);
+    if (match[2]) {
+      let hour = Number(match[2]);
+      const suffix = hour >= 12 ? "PM" : "AM";
+      hour = hour % 12 || 12;
+      text += " · " + hour + ":" + match[3] + " " + suffix;
+    }
+    if (match[4]) text += " " + match[4].trim();
+    return text;
   }
 
   function csvCell(value) {
@@ -634,17 +759,31 @@
 
   document.getElementById("export").addEventListener("click", exportCsv);
 
-  els.rows.addEventListener("click", (event) => {
+  function onCopyClick(event) {
     const btn = event.target.closest("button[data-copy]");
     if (!btn) return;
     const text = btn.dataset.copy;
     const done = () => {
+      btn.classList.add("copied");
       btn.textContent = "Copied";
-      setTimeout(() => { btn.textContent = "Copy"; }, 1200);
+      setTimeout(() => {
+        btn.classList.remove("copied");
+        btn.innerHTML = COPY_ICON;
+      }, 1200);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
     } else fallbackCopy(text, done);
+  }
+  els.rows.addEventListener("click", onCopyClick);
+  els.cards.addEventListener("click", onCopyClick);
+
+  document.getElementById("filters-toggle").addEventListener("click", () => {
+    const filters = document.getElementById("filters");
+    const open = filters.classList.toggle("open");
+    const toggle = document.getElementById("filters-toggle");
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.textContent = open ? "Hide" : "Show";
   });
 
   function fallbackCopy(text, done) {
@@ -665,6 +804,7 @@
     .then((data) => {
       const list = data && Array.isArray(data.applications) ? data.applications : [];
       state.apps = list.filter((app) => app && typeof app === "object");
+      els.updated.textContent = formatUpdated(data && data.updated);
       render();
     })
     .catch(() => {
