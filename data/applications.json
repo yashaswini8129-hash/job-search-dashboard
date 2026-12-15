@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 15:41 ET",
+ "updated": "2026-12-15 16:13 ET",
  "applications": [
   {
    "company": "GEICO",
@@ -14,6 +14,42 @@
    "date": "2026-12-15"
   },
   {
+   "company": "CVS Health",
+   "role": "Software Development Engineer (Full Stack)",
+   "job_id": "R1112525",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Massachusetts/Software-Development-Engineer--Full-Stack-_R1112525",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 16:08 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Gartner",
+   "role": "Full stack Software Engineer - Content Planning & Production",
+   "job_id": "116068",
+   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Full-stack-Software-Engineer---Content-Planning---Production_116068",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 16:02 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Mastercard",
+   "role": "Senior Software Engineer",
+   "job_id": "R-289666",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Senior-Software-Engineer_R-289666",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:55 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
    "company": "Humana",
    "role": "Senior Software Engineer",
    "job_id": "R-438023",
@@ -22,7 +58,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 15:40 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmed",
    "date": "2026-12-15"
   },
   {
@@ -50,6 +86,54 @@
    "date": "2026-12-15"
   },
   {
+   "company": "Anthropic",
+   "role": "Senior Software Engineer, Full-stack",
+   "job_id": "5174743008",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5174743008",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:31 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Affirm",
+   "role": "Software Engineer II, Fullstack (App Experience)",
+   "job_id": "7819445003",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7819445003",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:29 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Brex",
+   "role": "Software Engineer II, Frontend (Banking)",
+   "job_id": "8928935002",
+   "url": "https://job-boards.greenhouse.io/brex/jobs/8928935002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:29 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Verkada",
+   "role": "Senior Frontend Engineer - Web Platform",
+   "job_id": "5313909007",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5313909007",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:27 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
    "company": "CVS Health",
    "role": "Quality Engineer",
    "job_id": "R1126041",
@@ -58,6 +142,54 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 15:26 ET",
    "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Duolingo",
+   "role": "Senior Software Engineer, Android",
+   "job_id": "8628658002",
+   "url": "https://job-boards.greenhouse.io/duolingo/jobs/8628658002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:26 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "SeatGeek",
+   "role": "Senior Software Engineer, Fullstack",
+   "job_id": "7909225",
+   "url": "https://job-boards.greenhouse.io/seatgeek/jobs/7909225",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:26 ET",
+   "applied_by": "",
+   "reply_status": "Confirmed",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Upstart",
+   "role": "Frontend Software Engineer, Personal Loans",
+   "job_id": "8274702",
+   "url": "https://job-boards.greenhouse.io/upstart/jobs/8274702",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:24 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Natera",
+   "role": "Senior Software Engineer, Test Automation",
+   "job_id": "6272204004",
+   "url": "https://job-boards.greenhouse.io/natera/jobs/6272204004",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:22 ET",
+   "applied_by": "",
    "reply_status": "",
    "date": "2026-12-15"
   },
@@ -95,6 +227,30 @@
    "submitted_at": "2026-12-15 15:13 ET",
    "applied_by": "Workday Applier",
    "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "The U.S. Pharmacopeial Convention",
+   "role": "Senior Software Engineer",
+   "job_id": "",
+   "url": "",
+   "site": "unknown",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:04 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "GitHub",
+   "role": "Senior Software Engineer, Copilot Cloud Web",
+   "job_id": "2026-9153",
+   "url": "",
+   "site": "iCIMS (site unknown)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 15:03 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-15"
   },
   {
@@ -658,7 +814,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-14 17:22 ET",
    "applied_by": "Greenhouse Applier",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-14"
   },
   {
