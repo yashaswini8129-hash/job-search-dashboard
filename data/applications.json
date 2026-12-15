@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 16:13 ET",
+ "updated": "2026-12-15 16:43 ET",
  "applications": [
   {
    "company": "GEICO",
@@ -11,6 +11,54 @@
    "submitted_at": "2026-12-15 unknown",
    "applied_by": "",
    "reply_status": "Other - WOTC survey",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Guidewire",
+   "role": "Software Development Engineer in Test",
+   "job_id": "JR_15487",
+   "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/Software-Development-Engineer-in-Test_JR_15487",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 16:41",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "M&T Bank",
+   "role": "Senior Software Engineer - .NET/C# & Production Support",
+   "job_id": "R91393",
+   "url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB/job/Senior-Software-Engineer_R91393",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 16:36",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "CVS Health",
+   "role": "Senior Software Engineer (C#/.NET)",
+   "job_id": "R1119751",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Senior-Software-Engineer_R1119751-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 16:30",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "U.S. Bank",
+   "role": "Software Engineer 2 (Quality engineering)",
+   "job_id": "2026-0034100",
+   "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Atlanta-GA/Software-Engineer-2--Quality-engineering-_2026-0034100",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 16:13 ET",
+   "applied_by": "",
+   "reply_status": "",
    "date": "2026-12-15"
   },
   {
