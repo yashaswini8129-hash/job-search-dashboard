@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-15 13:10 ET",
+ "updated": "2026-12-15 14:08 ET",
  "applications": [
+  {
+   "company": "Canopy",
+   "role": "Senior Full Stack Engineer",
+   "job_id": "",
+   "url": "",
+   "site": "Greenhouse (unconfirmed)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 13:58 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Maximum",
+   "role": "Senior Software Engineer",
+   "job_id": "",
+   "url": "",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 13:56 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "TopDog Law",
+   "role": "Senior Software Engineer",
+   "job_id": "",
+   "url": "",
+   "site": "Rippling (unknown)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 13:56 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
   {
    "company": "Robinhood",
    "role": "Senior Android Engineer, Crypto Expansion",
@@ -523,6 +559,18 @@
    "job_id": "",
    "url": "",
    "site": "unknown",
+   "status": "Submitted",
+   "submitted_at": "",
+   "applied_by": "",
+   "reply_status": "Rejected",
+   "date": ""
+  },
+  {
+   "company": "Structure Health (f/k/a Cotiviti)",
+   "role": "Software Engineer, R&D Health Enablement*",
+   "job_id": "",
+   "url": "",
+   "site": "unknown (iCIMS)",
    "status": "Submitted",
    "submitted_at": "",
    "applied_by": "",
