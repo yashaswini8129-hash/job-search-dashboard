@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 16:43 ET",
+ "updated": "2026-12-15 17:12 ET",
  "applications": [
   {
    "company": "GEICO",
@@ -11,6 +11,42 @@
    "submitted_at": "2026-12-15 unknown",
    "applied_by": "",
    "reply_status": "Other - WOTC survey",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Affirm",
+   "role": "Senior Software Engineer, Backend (PBA - Growth)",
+   "job_id": "7808384003",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7808384003",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 17:02 ET",
+   "applied_by": "",
+   "reply_status": "Received",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "iRhythm",
+   "role": "Senior Test Automation Engineer I (SDET)",
+   "job_id": "JR1890",
+   "url": "https://irhythmtech.wd5.myworkdayjobs.com/en-US/iRhythm/job/Senior-Test-Automation-Engineer-I--SDET-_JR1890",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 16:50",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "ICW Group",
+   "role": "Software Development Engineer in Test II",
+   "job_id": "JR101789",
+   "url": "https://icwgroup.wd5.myworkdayjobs.com/en-US/ICW/job/Software-Development-Engineer-in-Test-II_JR101789",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 16:45",
+   "applied_by": "",
+   "reply_status": "",
    "date": "2026-12-15"
   },
   {
@@ -44,7 +80,7 @@
    "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/Senior-Software-Engineer_R1119751-1",
    "site": "Workday",
    "status": "Submitted",
-   "submitted_at": "2026-12-15 16:30",
+   "submitted_at": "2026-12-15 16:30 ET",
    "applied_by": "",
    "reply_status": "",
    "date": "2026-12-15"
@@ -58,7 +94,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 16:13 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation",
    "date": "2026-12-15"
   },
   {
@@ -74,6 +110,30 @@
    "date": "2026-12-15"
   },
   {
+   "company": "Reddit",
+   "role": "Full-Stack Software Engineer, Signals",
+   "job_id": "8415139",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8415139",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 16:04 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Chime",
+   "role": "Software Engineer, Deposits & Insights",
+   "job_id": "8944925002",
+   "url": "https://job-boards.greenhouse.io/chime/jobs/8944925002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 16:03 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
    "company": "Gartner",
    "role": "Full stack Software Engineer - Content Planning & Production",
    "job_id": "116068",
@@ -82,7 +142,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 16:02 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation",
    "date": "2026-12-15"
   },
   {
