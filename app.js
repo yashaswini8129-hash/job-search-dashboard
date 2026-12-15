@@ -90,7 +90,7 @@
     if (/offer/.test(blob)) return "offer";
     if (/assess|take[- ]?home|coding test|\boa\b|hackerrank/.test(blob)) return "assessment";
     if (/interview|phone screen|onsite|on-site/.test(blob)) return "interview";
-    if (/reject|declin|not selected/.test(blob)) return "rejected";
+    if (/reject|declin|not selected|\bclosed\b/.test(blob)) return "rejected";
     return "submitted";
   }
 
