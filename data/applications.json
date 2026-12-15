@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 09:43 ET",
+ "updated": "2026-12-15 10:06 ET",
  "applications": [
   {
    "company": "Reddit",
@@ -46,7 +46,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 09:04 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-15"
   },
   {
@@ -296,6 +296,18 @@
    "url": "",
    "site": "Lever",
    "status": "Rejected",
+   "submitted_at": "",
+   "applied_by": "",
+   "reply_status": "Rejected",
+   "date": ""
+  },
+  {
+   "company": "Liberty Mutual",
+   "role": "Software Engineer",
+   "job_id": "2026-262722",
+   "url": "",
+   "site": "unknown",
+   "status": "Submitted",
    "submitted_at": "",
    "applied_by": "",
    "reply_status": "Rejected",
