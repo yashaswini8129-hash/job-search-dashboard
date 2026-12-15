@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-15 09:12 ET",
+ "updated": "2026-12-15 09:43 ET",
  "applications": [
+  {
+   "company": "Reddit",
+   "role": "Software Engineer",
+   "job_id": "8460679",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8460679",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 09:13 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Chime",
+   "role": "Senior Software Engineer, Developer Foundations",
+   "job_id": "8954542002",
+   "url": "https://boards.greenhouse.io/chime/jobs/8954542002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 09:12 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
+  {
+   "company": "Robinhood",
+   "role": "Android Engineer II, Money Experience",
+   "job_id": "8477799",
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8477799",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-15 09:09 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-15"
+  },
   {
    "company": "Notion",
    "role": "Software Engineer, Trust & Safety",
