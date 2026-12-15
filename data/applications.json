@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 12:43 ET",
+ "updated": "2026-12-15 13:10 ET",
  "applications": [
   {
    "company": "Robinhood",
@@ -508,6 +508,18 @@
   {
    "company": "Veeam",
    "role": "Senior Engineer, Connector Framework",
+   "job_id": "",
+   "url": "",
+   "site": "unknown",
+   "status": "Submitted",
+   "submitted_at": "",
+   "applied_by": "",
+   "reply_status": "Rejected",
+   "date": ""
+  },
+  {
+   "company": "DTCC",
+   "role": "Software Engineer - Java Full Stack",
    "job_id": "",
    "url": "",
    "site": "unknown",
