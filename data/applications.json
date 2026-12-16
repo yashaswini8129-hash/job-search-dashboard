@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-16 13:37 ET",
+ "updated": "2026-12-16 14:06 ET",
  "applications": [
+  {
+   "company": "Vercel",
+   "role": "Software Engineer, Full-Stack",
+   "job_id": "6288853004",
+   "url": "https://job-boards.greenhouse.io/vercel/jobs/6288853004",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 13:31 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "Dec"
+  },
+  {
+   "company": "Affirm",
+   "role": "Senior Software Engineer, Backend (Continuous Delivery)",
+   "job_id": "8181191003",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8181191003",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 13:30 ET",
+   "applied_by": "",
+   "reply_status": "Received",
+   "date": "Dec"
+  },
+  {
+   "company": "Riot Games",
+   "role": "Senior Software Engineer, Build Platforms - VALORANT",
+   "job_id": "8434994",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8434994?gh_jid=8434994",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 13:30 ET",
+   "applied_by": "",
+   "reply_status": "Confirmed",
+   "date": "Dec"
+  },
+  {
+   "company": "MongoDB",
+   "role": "Senior Software Engineer, Cloud Payments",
+   "job_id": "8397699",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8397699",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 13:28 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "Dec"
+  },
+  {
+   "company": "Bandwidth",
+   "role": "Software Engineer (Voice)",
+   "job_id": "8400122",
+   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8400122",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 13:27 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "Dec"
+  },
   {
    "company": "Riot Games",
    "role": "Senior Software Engineer, Core Services - VALORANT",
@@ -194,6 +254,30 @@
    "date": "Dec"
   },
   {
+   "company": "Expedia",
+   "role": "Software Development Engineer II",
+   "job_id": "R-111927",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 13:38 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Expedia",
+   "role": "Software Development Engineer II - Marketplace Technology",
+   "job_id": "R-111891",
+   "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 13:36 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-16"
+  },
+  {
    "company": "Freddie Mac",
    "role": "Senior Software Engineer (JR17758)",
    "job_id": "JR17758",
@@ -238,7 +322,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-16 13:25",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation",
    "date": "2026-12-16"
   },
   {
@@ -250,7 +334,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-16 13:25",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation",
    "date": "2026-12-16"
   },
   {
@@ -766,7 +850,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 15:26 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-15"
   },
   {
