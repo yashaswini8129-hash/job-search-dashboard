@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-16 15:41 ET",
+ "updated": "2026-12-16 16:10 ET",
  "applications": [
+  {
+   "company": "Scout Motors",
+   "role": "Sr. Software Engineer (Android)-Digital Products",
+   "job_id": "5300760007",
+   "url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5300760007",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 15:31 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "Dec"
+  },
+  {
+   "company": "IXL Learning",
+   "role": "Software Engineer, Core Technology",
+   "job_id": "8963067002",
+   "url": "https://www.ixl.com/company/jobs?gh_jid=8963067002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 15:30 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "Dec"
+  },
+  {
+   "company": "Veracode",
+   "role": "Performance Test Engineer",
+   "job_id": "8944197002",
+   "url": "https://job-boards.greenhouse.io/veracode/jobs/8944197002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 15:30 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "Dec"
+  },
+  {
+   "company": "IXL Learning",
+   "role": "Senior Software Engineer, Core Technology",
+   "job_id": "8963076002",
+   "url": "https://www.ixl.com/company/jobs?gh_jid=8963076002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 15:29 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "Dec"
+  },
+  {
+   "company": "IXL Learning",
+   "role": "Software Engineer",
+   "job_id": "8963047002",
+   "url": "https://www.ixl.com/company/jobs?gh_jid=8963047002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 15:28 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "Dec"
+  },
+  {
+   "company": "IXL Learning",
+   "role": "Senior Software Engineer",
+   "job_id": "8963055002",
+   "url": "https://www.ixl.com/company/jobs?gh_jid=8963055002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "Dec 16 2026 15:27 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "Dec"
+  },
   {
    "company": "Vercel",
    "role": "Software Engineer, Full-Stack",
@@ -298,7 +370,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-16 15:26 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-16"
   },
   {
@@ -322,7 +394,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-16 15:25",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-16"
   },
   {
@@ -1727,6 +1799,18 @@
    "submitted_at": "",
    "applied_by": "",
    "reply_status": "Rejected",
+   "date": ""
+  },
+  {
+   "company": "Life360",
+   "role": "Senior Backend Engineer II, AI Native, Vertical Experiences",
+   "job_id": "",
+   "url": "",
+   "site": "unknown",
+   "status": "Closed",
+   "submitted_at": "",
+   "applied_by": "",
+   "reply_status": "Closed - filled",
    "date": ""
   }
  ]
