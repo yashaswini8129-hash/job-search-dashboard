@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 14:06 ET",
+ "updated": "2026-12-16 15:41 ET",
  "applications": [
   {
    "company": "Vercel",
@@ -252,6 +252,78 @@
    "applied_by": "",
    "reply_status": "",
    "date": "Dec"
+  },
+  {
+   "company": "NBCUniversal",
+   "role": "Sr. Software Engineer",
+   "job_id": "744000166730859",
+   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000166730859",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 15:29",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "NBCUniversal",
+   "role": "Associate SDET (Software Development Engineer in Test)",
+   "job_id": "744000162180744",
+   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000162180744",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 15:29",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Gen Digital",
+   "role": "Senior Front-End Full Stack Engineer (TypeScript)",
+   "job_id": "3dcdaaf6-6b17-4f08-9212-548942ad8ea3",
+   "url": "https://jobs.ashbyhq.com/gen-digital/3dcdaaf6-6b17-4f08-9212-548942ad8ea3",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 15:27",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Salesforce",
+   "role": "Software Engineer Infrastructure and Distributed Systems",
+   "job_id": "JR368687",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer-Infrastructure-and-Distributed-Systems_JR368687",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 15:26 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Gen Digital",
+   "role": "Senior Software Engineer",
+   "job_id": "f4ba76dd-84c7-497d-a5f6-2efcfe8deff4",
+   "url": "https://jobs.ashbyhq.com/gen-digital/f4ba76dd-84c7-497d-a5f6-2efcfe8deff4",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 15:26",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Voleon",
+   "role": "Senior Software Engineer, Platform Team",
+   "job_id": "8078a229-ee34-4b5c-a6b3-10ce5e0cae49",
+   "url": "https://jobs.ashbyhq.com/voleon/8078a229-ee34-4b5c-a6b3-10ce5e0cae49",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 15:25",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
   },
   {
    "company": "Expedia",
