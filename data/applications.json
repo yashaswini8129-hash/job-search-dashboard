@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 16:10 ET",
+ "updated": "2026-12-16 23:10 ET",
  "applications": [
   {
    "company": "Scout Motors",
@@ -326,6 +326,114 @@
    "date": "Dec"
   },
   {
+   "company": "Point72",
+   "role": "Software Engineer, PMRA Systems",
+   "job_id": "8959723002",
+   "url": "https://job-boards.greenhouse.io/point72/jobs/8959723002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 18:33 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Block",
+   "role": "Software Engineer, Bank Rails",
+   "job_id": "5505294008",
+   "url": "http://block.xyz/careers/jobs/5505294008?gh_jid=5505294008",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 18:32 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Tebra",
+   "role": "Senior Software Engineer",
+   "job_id": "4759623005",
+   "url": "https://job-boards.greenhouse.io/tebra/jobs/4759623005",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 18:32 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "MongoDB",
+   "role": "Software Engineer 2, Atlas Growth Partner Integrations",
+   "job_id": "8383896",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 18:31 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Vestmark",
+   "role": "Senior Software Engineer",
+   "job_id": "8374965",
+   "url": "https://job-boards.greenhouse.io/vestmark/jobs/8374965",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 18:31 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Hewlett Packard Enterprise",
+   "role": "Java/Spring Boot Software Engineer/Developer",
+   "job_id": "1213709",
+   "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Java-Spring-Boot-Software-Engineer-Developer_1213709-2",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 18:30 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "Snowflake",
+   "role": "Senior Software Engineer - Cortex Tools",
+   "job_id": "84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+   "url": "https://jobs.ashbyhq.com/snowflake/84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 18:30",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "AbbVie",
+   "role": "Full-Stack Software Engineer II",
+   "job_id": "3743990017328236",
+   "url": "https://jobs.smartrecruiters.com/Abbvie/3743990017328236",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 18:30",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
+   "company": "AbbVie",
+   "role": "Backend Software Engineer II",
+   "job_id": "3743990017239486",
+   "url": "https://jobs.smartrecruiters.com/Abbvie/3743990017239486",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-16 18:29",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-16"
+  },
+  {
    "company": "NBCUniversal",
    "role": "Sr. Software Engineer",
    "job_id": "744000166730859",
@@ -418,7 +526,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-16 13:36 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-16"
   },
   {
@@ -646,7 +754,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-16 09:15",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-16"
   },
   {
@@ -1150,7 +1258,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 14:58 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-15"
   },
   {
