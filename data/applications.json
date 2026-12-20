@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 09:06 ET",
+ "updated": "2026-12-20 14:07 ET",
  "applications": [
   {
    "company": "Verkada",
@@ -46,7 +46,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-18 18:06 ET",
    "applied_by": "Greenhouse Applier",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-18"
   },
   {
@@ -634,7 +634,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-17 15:27 ET",
    "applied_by": "",
-   "reply_status": "Confirmation",
+   "reply_status": "Rejected",
    "date": "2026-12-17"
   },
   {
