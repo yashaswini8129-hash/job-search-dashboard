@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-18 18:09 ET",
+ "updated": "2026-12-20 09:06 ET",
  "applications": [
+  {
+   "company": "Verkada",
+   "role": "Senior Frontend Engineer - Fleet Management",
+   "job_id": "5287692007",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/5287692007",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-18 18:09 ET",
+   "applied_by": "Greenhouse Applier",
+   "reply_status": "",
+   "date": "2026-12-18"
+  },
+  {
+   "company": "The New York Times",
+   "role": "Senior Android Developer, Games Apps",
+   "job_id": "4746671005",
+   "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4746671005",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-18 18:09 ET",
+   "applied_by": "Greenhouse Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-18"
+  },
+  {
+   "company": "StubHub",
+   "role": "Senior Software Engineer - Sponsored Listings (Fullstack)",
+   "job_id": "4901673101",
+   "url": "https://job-boards.eu.greenhouse.io/stubhubinc/jobs/4901673101",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-18 18:08 ET",
+   "applied_by": "Greenhouse Applier",
+   "reply_status": "",
+   "date": "2026-12-18"
+  },
+  {
+   "company": "FanDuel",
+   "role": "Senior Software Engineer",
+   "job_id": "8301034",
+   "url": "https://www.fanduel.careers/open-positions?gh_jid=8301034",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-18 18:06 ET",
+   "applied_by": "Greenhouse Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-18"
+  },
+  {
+   "company": "Starburst",
+   "role": "Senior Software Engineer, Control Plane",
+   "job_id": "5432864008",
+   "url": "https://job-boards.greenhouse.io/starburst/jobs/5432864008",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-18 18:06 ET",
+   "applied_by": "Greenhouse Applier",
+   "reply_status": "Rejected",
+   "date": "2026-12-18"
+  },
+  {
+   "company": "Datadog",
+   "role": "Senior Software Engineer",
+   "job_id": "3851935",
+   "url": "https://careers.datadoghq.com/detail/3851935/?gh_jid=3851935",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-18 18:04 ET",
+   "applied_by": "Greenhouse Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-18"
+  },
+  {
+   "company": "Current",
+   "role": "Senior Software Engineer",
+   "job_id": "8262145",
+   "url": "https://current.com/careers/open-positions/?id=8262145&gh_jid=8262145",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-18 18:03 ET",
+   "applied_by": "Greenhouse Applier",
+   "reply_status": "",
+   "date": "2026-12-18"
+  },
   {
    "company": "Outset",
    "role": "Quality Engineer",
@@ -10,7 +94,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-18 18:01",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-18"
   },
   {
@@ -82,7 +166,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-18 15:08 ET",
    "applied_by": "Greenhouse Applier",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-18"
   },
   {
@@ -310,7 +394,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-18 09:14 ET",
    "applied_by": "Greenhouse Applier",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-18"
   },
   {
@@ -1462,7 +1546,7 @@
    "status": "Submitted",
    "submitted_at": "Dec 16 2026 12:23 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-16"
   },
   {
@@ -1786,7 +1870,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 16:50",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-15"
   },
   {
@@ -1846,7 +1930,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 16:13 ET",
    "applied_by": "",
-   "reply_status": "Confirmation",
+   "reply_status": "Rejected",
    "date": "2026-12-15"
   },
   {
@@ -1894,7 +1978,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 16:02 ET",
    "applied_by": "",
-   "reply_status": "Confirmation",
+   "reply_status": "Rejected",
    "date": "2026-12-15"
   },
   {
@@ -2002,7 +2086,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 15:26 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-15"
   },
   {
@@ -2863,6 +2947,18 @@
    "job_id": "336129",
    "url": "",
    "site": "unknown",
+   "status": "Submitted",
+   "submitted_at": "",
+   "applied_by": "",
+   "reply_status": "Rejected",
+   "date": ""
+  },
+  {
+   "company": "Allstate",
+   "role": "Senior AI Software Engineer",
+   "job_id": "R36143",
+   "url": "",
+   "site": "Workday",
    "status": "Submitted",
    "submitted_at": "",
    "applied_by": "",
