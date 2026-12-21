@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 15:36 ET",
+ "updated": "2026-12-21 16:11 ET",
  "applications": [
   {
    "company": "Appian",
@@ -22,7 +22,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 15:26 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-21"
   },
   {
@@ -58,7 +58,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 15:21",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-21"
   },
   {
@@ -1894,7 +1894,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-16 11:29 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-16"
   },
   {
