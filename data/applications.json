@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-21 14:06 ET",
+ "updated": "2026-12-21 15:36 ET",
  "applications": [
+  {
+   "company": "Appian",
+   "role": "Senior Software Engineer - Data Fabric",
+   "job_id": "7938243",
+   "url": "https://job-boards.greenhouse.io/appian/jobs/7938243",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-21 15:27 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-21"
+  },
+  {
+   "company": "The Trade Desk",
+   "role": "Senior Software Engineer",
+   "job_id": "5200996007",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5200996007",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-21 15:26 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-21"
+  },
+  {
+   "company": "Reddit",
+   "role": "Senior Software Engineer, Ads",
+   "job_id": "6909091",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/6909091",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-21 15:25 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-21"
+  },
+  {
+   "company": "Bandwidth",
+   "role": "Sr. Software Engineer (Numbers)",
+   "job_id": "8214753",
+   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8214753",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-21 15:24 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-21"
+  },
+  {
+   "company": "Illumio",
+   "role": "Sr. Software Engineer ",
+   "job_id": "53c8aaaa-8198-4fcd-9f49-31a265469ec5",
+   "url": "https://jobs.ashbyhq.com/illumio/53c8aaaa-8198-4fcd-9f49-31a265469ec5",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-21 15:21",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-21"
+  },
   {
    "company": "LinkedIn",
    "role": "Sr. Android Software Engineer - Infrastructure",
@@ -226,7 +286,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-18 18:09 ET",
    "applied_by": "Greenhouse Applier",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-18"
   },
   {
