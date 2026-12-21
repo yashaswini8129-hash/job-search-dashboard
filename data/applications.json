@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 14:07 ET",
+ "updated": "2026-12-21 12:10 ET",
  "applications": [
   {
    "company": "Verkada",
@@ -94,7 +94,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-18 18:01",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-18"
   },
   {
@@ -106,7 +106,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-18 15:13",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-18"
   },
   {
@@ -214,7 +214,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-18 12:18 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-18"
   },
   {
@@ -670,7 +670,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-17 15:26",
    "applied_by": "",
-   "reply_status": "Confirmation",
+   "reply_status": "Rejected",
    "date": "2026-12-17"
   },
   {
@@ -694,7 +694,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-17 15:25",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-17"
   },
   {
@@ -826,7 +826,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-17 12:26 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-17"
   },
   {
@@ -2374,7 +2374,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 12:14 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-15"
   },
   {
