@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 13:41 ET",
+ "updated": "2026-12-21 14:06 ET",
  "applications": [
   {
    "company": "LinkedIn",
@@ -58,7 +58,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 13:33 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-21"
   },
   {
@@ -69,6 +69,18 @@
    "site": "Lever",
    "status": "Submitted",
    "submitted_at": "2026-12-21 13:33",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-21"
+  },
+  {
+   "company": "Affirm",
+   "role": "Software Engineer II, Fullstack (Zero to One Labs)",
+   "job_id": "8207833003",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8207833003",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-21 13:33 ET",
    "applied_by": "",
    "reply_status": "",
    "date": "2026-12-21"
@@ -118,7 +130,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 13:31",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-21"
   },
   {
@@ -130,7 +142,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 13:31",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-21"
   },
   {
@@ -142,7 +154,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 13:31 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-21"
   },
   {
@@ -154,7 +166,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 13:29 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-21"
   },
   {
@@ -166,7 +178,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 13:28 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-21"
   },
   {
@@ -178,7 +190,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 13:27",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-21"
   },
   {
@@ -1126,7 +1138,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-17 09:49 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-17"
   },
   {
@@ -3024,6 +3036,18 @@
    "applied_by": "Greenhouse Applier",
    "reply_status": "",
    "date": "2026-12-14"
+  },
+  {
+   "company": "BILL",
+   "role": "Senior Software Engineer",
+   "job_id": "",
+   "url": "",
+   "site": "unknown",
+   "status": "Submitted",
+   "submitted_at": "2026-11-11 11:51 ET",
+   "applied_by": "",
+   "reply_status": "Closed - filled",
+   "date": "2026-11-11"
   },
   {
    "company": "Wealthfront",
