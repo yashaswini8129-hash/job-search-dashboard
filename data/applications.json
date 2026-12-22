@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-22 09:40 ET",
+ "updated": "2026-12-22 10:07 ET",
  "applications": [
+  {
+   "company": "AssemblyAI",
+   "role": "Senior Software Engineer, Billing & Accounts",
+   "job_id": "4762277005",
+   "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4762277005",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:54 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Zencastr",
+   "role": "QA Engineer",
+   "job_id": "b1b7edc4-729d-4ce7-8e17-c5d56998ac9a",
+   "url": "https://jobs.ashbyhq.com/zencastr/b1b7edc4-729d-4ce7-8e17-c5d56998ac9a",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:49",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Reddit",
+   "role": "Frontend Engineer, Ads",
+   "job_id": "8194576",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8194576",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:48 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "IXL Learning",
+   "role": "Front-End Software Engineer, IXL Product",
+   "job_id": "8542260002",
+   "url": "https://www.ixl.com/company/jobs?gh_jid=8542260002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:48 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Triumph",
+   "role": "Senior Software Engineer, Arcade (Backend)",
+   "job_id": "87932ad8-5694-4d99-938c-290b1d8d763d",
+   "url": "https://jobs.ashbyhq.com/triumph-arcade/87932ad8-5694-4d99-938c-290b1d8d763d",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:48",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Lambda",
+   "role": "Software Engineer \u2013 Identity & Access Management",
+   "job_id": "9f67b0c1-e5ff-4478-943a-f9d640bd0e1a",
+   "url": "https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:48",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "The Trade Desk",
+   "role": "Software Engineer II",
+   "job_id": "5196829007",
+   "url": "https://job-boards.greenhouse.io/thetradedesk/jobs/5196829007",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:45 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Chime",
+   "role": "Senior Software Engineer, Growth",
+   "job_id": "8627466002",
+   "url": "https://boards.greenhouse.io/chime/jobs/8627466002?gh_jid=8627466002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:39 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Samsara",
+   "role": "Software Engineer II",
+   "job_id": "8223645",
+   "url": "https://www.samsara.com/company/careers/roles/8223645?gh_jid=8223645",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:39 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-22"
+  },
   {
    "company": "Nexxen",
    "role": "Senior Software Engineer, ML & Real-Time Systems - AdTech Bidding Platform / Traffic Shaping Specialist",
@@ -10,7 +118,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-22 09:39",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-22"
   },
   {
@@ -22,7 +130,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-22 09:39",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-22"
   },
   {
@@ -33,6 +141,54 @@
    "site": "Ashby",
    "status": "Submitted",
    "submitted_at": "2026-12-22 09:38",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Reddit",
+   "role": "Software Engineer, Ads",
+   "job_id": "6469397",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/6469397",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:35 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Verkada",
+   "role": "Senior Backend Engineer - Alerts and Operations",
+   "job_id": "4128700007",
+   "url": "https://job-boards.greenhouse.io/verkada/jobs/4128700007",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:34 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Block",
+   "role": "Software Engineer, Finance Applications",
+   "job_id": "4901418008",
+   "url": "http://block.xyz/careers/jobs/4901418008?gh_jid=4901418008",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:33 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Toast",
+   "role": "Senior Software Engineer",
+   "job_id": "8233154",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8233154",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:32 ET",
    "applied_by": "",
    "reply_status": "",
    "date": "2026-12-22"
