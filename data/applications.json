@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-22 08:12 ET",
+ "updated": "2026-12-22 09:40 ET",
  "applications": [
+  {
+   "company": "Nexxen",
+   "role": "Senior Software Engineer, ML & Real-Time Systems - AdTech Bidding Platform / Traffic Shaping Specialist",
+   "job_id": "c07b0697-35c0-4b60-80f9-5c584c4fb6e4",
+   "url": "https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:39",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Lambda",
+   "role": "Senior Software Engineer - Identity & Access Management",
+   "job_id": "479eed4c-ae60-4b61-ad25-fcd1323cb92f",
+   "url": "https://jobs.ashbyhq.com/Lambda/479eed4c-ae60-4b61-ad25-fcd1323cb92f",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:39",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-22"
+  },
+  {
+   "company": "Plaud",
+   "role": "Backend Engineer, API & Real-time Infrastructure",
+   "job_id": "36b5d86d-6a3b-46a3-a67e-247a62db7569",
+   "url": "https://jobs.ashbyhq.com/Plaud/36b5d86d-6a3b-46a3-a67e-247a62db7569",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-22 09:38",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-22"
+  },
   {
    "company": "LangChain",
    "role": "Senior Backend Software Engineer, AI Observability & Evals Platform (NYC)",
@@ -2554,7 +2590,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-15 16:41",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-15"
   },
   {
