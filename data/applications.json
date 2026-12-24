@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-24 13:08 ET",
+ "updated": "2026-12-24 13:40 ET",
  "applications": [
+  {
+   "company": "Cox Automotive",
+   "role": "Software Engineer II",
+   "job_id": "R202685782",
+   "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Overland-Park-KS/Software-Engineer-II_R202685782",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 13:27 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Target",
+   "role": "Senior Engineer - Tax, Fees & Finance Enablement",
+   "job_id": "R0000482341",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Senior-Engineer---Tax--Fees---Finance-Enablement_R0000482341",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 13:24 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Target",
+   "role": "Sr Engineer - Enterprise Cart & Checkout",
+   "job_id": "R0000480014",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-Engineer---Enterprise-Cart---Checkout_R0000480014",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 13:21 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "CVS Health",
+   "role": "Senior Software Development Engineer (Loyalty APIs)",
+   "job_id": "R1134216",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Senior-Software-Development-Engineer_R1134216",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 13:18 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "CVS Health",
+   "role": "Senior Software Development Engineer (Java/Spring)",
+   "job_id": "R1129588",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Richardson-909-E-Collins-Blvd/Senior-Software-Development-Engineer_R1129588",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 13:15 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "CVS Health",
+   "role": "Senior Software Development Engineer (Oak Street Health backend)",
+   "job_id": "R1133978",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Work-from-home/Senior-Software-Development-Engineer_R1133978",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 13:12 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Citi",
+   "role": "Senior Java Backend Developer- Assistant Vice President",
+   "job_id": "26989277",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Java-Developer---Assistant-Vice-President_26989277",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 13:09 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
   {
    "company": "ElevenLabs",
    "role": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
