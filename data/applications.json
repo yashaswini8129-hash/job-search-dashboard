@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-24 10:35 ET",
+ "updated": "2026-12-24 11:14 ET",
  "applications": [
+  {
+   "company": "Dematic (KION Group)",
+   "role": "Software Engineer",
+   "job_id": "JR-0098738",
+   "url": "https://kiongroup.wd3.myworkdayjobs.com/KIONGroup/job/Grand-Rapids-MI-United-States/Software-Engineer_JR-0098738-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 11:08 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Entrust",
+   "role": "Software Engineer II - Java",
+   "job_id": "R004285",
+   "url": "https://entrust.wd1.myworkdayjobs.com/EntrustCareers/job/United-States---Shakopee-MN-GHQ/Software-Developer-II---Java---Instant-ID-as-a-Service---Secura_R004285",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 11:04 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Morgan Stanley",
+   "role": "Associate, Software Engineer",
+   "job_id": "JR037440",
+   "url": "https://ms.wd5.myworkdayjobs.com/External/job/Alpharetta-Georgia-United-States-of-America/Associate--Software-Engineer_JR037440",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 10:59 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Snap",
+   "role": "Software Engineer, Backend, Level 4",
+   "job_id": "Q426SWEB2",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Los-Angeles-California/Software-Engineer--Backend--Level-4_Q426SWEB2-2",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 10:53 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
   {
    "company": "WEX",
    "role": "Software Development Engineer \u2014 Mobility Engineering",
@@ -10,7 +58,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 10:13 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
