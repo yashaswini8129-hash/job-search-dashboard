@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-23 15:43 ET",
+ "updated": "2026-12-24 08:05 ET",
  "applications": [
+  {
+   "company": "GEICO",
+   "role": "Senior Software Engineer - .NET - HYBRID",
+   "job_id": "R0067198",
+   "url": "https://geico.wd1.myworkdayjobs.com/External/job/Bethesda-MD/Senior-Software-Engineer---NET---HYBRID_R0067198",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 19:18 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Other - WOTC survey",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "Zillow",
+   "role": "Software Engineering, Full Stack",
+   "job_id": "P752268",
+   "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Software-Engineering--Full-Stack_P752268",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 19:14 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "Zendesk",
+   "role": "Senior Backend Engineer",
+   "job_id": "R35884",
+   "url": "https://zendesk.wd1.myworkdayjobs.com/zendesk/job/Madison-Wisconsin-United-States-of-America/Senior-Backend-Engineer_R35884",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 19:06 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "M&T Bank",
+   "role": "Senior Software Engineer",
+   "job_id": "R92728",
+   "url": "https://mtb.wd5.myworkdayjobs.com/MTB/job/Buffalo-NY/Senior-Software-Engineer_R92728",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 19:02 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "State Street",
+   "role": "Software Engineering & Development, AVP",
+   "job_id": "R-802453",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering---Development--AVP_R-802453-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 18:56 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "Truist",
+   "role": "Software Engineer---Java and Cloud",
+   "job_id": "R0123087",
+   "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Raleigh-NC/Software-Engineer---Java-and-Cloud_R0123087",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 18:52 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "Citi",
+   "role": "Backend Java Developer",
+   "job_id": "261011461",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Backend-Java-Developer_261011461",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 18:44 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "Citi",
+   "role": "Java Developer - Officer",
+   "job_id": "261017798",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Jersey-City-New-Jersey-United-States/Java-Developer---Officer_261017798",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 18:43 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "CVS Health",
+   "role": "Software Development Engineer",
+   "job_id": "R1133985",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Work-from-home/Software-Development-Engineer_R1133985",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 18:37 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "CVS Health",
+   "role": "Software Development Engineer (SDET)",
+   "job_id": "R1132098",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Connecticut/Software-Development-Engineer--SDET-_R1132098",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 18:36 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-23"
+  },
+  {
+   "company": "January",
+   "role": "Software Engineer",
+   "job_id": "bcd14f2d-c954-48ef-9df8-411a4b794e9f",
+   "url": "https://jobs.ashbyhq.com/january/bcd14f2d-c954-48ef-9df8-411a4b794e9f",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-23 18:31 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-23"
+  },
   {
    "company": "Zeta Global",
    "role": "Senior QA Engineer, Data Analytics",
@@ -10,7 +142,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-23 15:29 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-23"
   },
   {
@@ -22,7 +154,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-23 15:28 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-23"
   },
   {
@@ -850,7 +982,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-22 09:39",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-22"
   },
   {
@@ -1078,7 +1210,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 17:26 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-21"
   },
   {
@@ -1306,7 +1438,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 17:19 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-21"
   },
   {
@@ -4418,6 +4550,18 @@
    "date": "2026-12-10"
   },
   {
+   "company": "T. Rowe Price",
+   "role": "Senior Full Stack Engineer",
+   "job_id": "84103",
+   "url": "",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-09",
+   "applied_by": "",
+   "reply_status": "Rejected",
+   "date": "2026-12-09"
+  },
+  {
    "company": "BILL",
    "role": "Senior Software Engineer",
    "job_id": "",
@@ -4615,6 +4759,18 @@
    "job_id": "",
    "url": "",
    "site": "unknown",
+   "status": "Submitted",
+   "submitted_at": "",
+   "applied_by": "",
+   "reply_status": "Rejected",
+   "date": ""
+  },
+  {
+   "company": "Abbott",
+   "role": "Sr. Software Engineer",
+   "job_id": "31165827",
+   "url": "",
+   "site": "Workday (via Sorce forwarder)",
    "status": "Submitted",
    "submitted_at": "",
    "applied_by": "",
