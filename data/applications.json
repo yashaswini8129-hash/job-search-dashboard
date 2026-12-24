@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24 08:05 ET",
+ "updated": "2026-12-24 09:42 ET",
  "applications": [
+  {
+   "company": "Citi",
+   "role": "Java Backend Developer",
+   "job_id": "261013661",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Jacksonville-Florida-United-States/Java-Backend-Developer_261013661-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 09:39 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Broadridge",
+   "role": "Senior Software Engineer (Hybrid - Newark, NJ or NYC)",
+   "job_id": "JR1085742",
+   "url": "https://broadridge.wd5.myworkdayjobs.com/Careers/job/Newark-NJ/Senior-Software-Engineer--Hybrid---Newark--NJ-or-NYC-_JR1085742-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 09:35 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
   {
    "company": "GEICO",
    "role": "Senior Software Engineer - .NET - HYBRID",
