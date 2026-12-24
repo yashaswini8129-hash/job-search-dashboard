@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-24 12:08 ET",
+ "updated": "2026-12-24 12:41 ET",
  "applications": [
+  {
+   "company": "Hagerty",
+   "role": "Software Engineer",
+   "job_id": "R5524",
+   "url": "https://hagerty.wd5.myworkdayjobs.com/hagerty/job/United-States/Software-Engineer_R5524",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 12:32 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "RELX",
+   "role": "Senior Backend Software Engineer II",
+   "job_id": "R122621",
+   "url": "https://relx.wd3.myworkdayjobs.com/relx/job/Raleigh-NC/Senior-Backend-Software-Engineer-II_R122621",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 12:25 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Fiserv",
+   "role": "Software Development Engineering - Advisor I",
+   "job_id": "R-10408946",
+   "url": "https://fiserv.wd5.myworkdayjobs.com/EXT/job/Remote-Georgia/Software-Development-Engineering---Advisor-I_R-10408946",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 12:21 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Deckers Brands",
+   "role": "Sr. Software Engineer - Retail Technology",
+   "job_id": "22166",
+   "url": "https://deckers.wd5.myworkdayjobs.com/Deckers/job/US---California-Remote/Sr-Software-Engineer---Retail-Technology_22166",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 12:14 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
   {
    "company": "Ensono",
    "role": "Senior Java Consultant",
