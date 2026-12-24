@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-24 09:42 ET",
+ "updated": "2026-12-24 10:13 ET",
  "applications": [
+  {
+   "company": "Sony Interactive Entertainment",
+   "role": "Software Eng II, Platform Core Solutions (Shared Frameworks & Services)",
+   "job_id": "6267314004",
+   "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6267314004",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 09:57 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "McKesson",
+   "role": "Software Engineer - Finance Systems",
+   "job_id": "JR0158752",
+   "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-VA-Richmond/Software-Engineer---Finance-Systems_JR0158752",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 09:52 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Cigna",
+   "role": "Software Engineering Advisor- Hybrid",
+   "job_id": "26014853",
+   "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomington-MN/Software-Engineering-Advisor--Hybrid_26014853",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 09:47 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Cigna",
+   "role": "Software Engineering Senior Advisor- Hybrid",
+   "job_id": "26014852",
+   "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Charlotte-NC/Software-Engineering-Senior-Advisor--Hybrid_26014852",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 09:45 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "TD Bank",
+   "role": "Software Engineer III (US)",
+   "job_id": "R_1527973",
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mount-Laurel-New-Jersey/Software-Engineer-III--US-_R_1527973",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 09:42 ET",
+   "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
   {
    "company": "Citi",
    "role": "Java Backend Developer",
@@ -10,7 +70,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 09:39 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
@@ -346,7 +406,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-22 13:26 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-22"
   },
   {
