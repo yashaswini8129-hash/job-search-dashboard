@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-24 14:38 ET",
+ "updated": "2026-12-24 15:10 ET",
  "applications": [
+  {
+   "company": "Humana",
+   "role": "Senior Full Stack Engineer",
+   "job_id": "R-441362",
+   "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Louisville-KY/Senior-Full-Stack-Engineer_R-441362",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 15:08 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Humana",
+   "role": "Senior Full Stack Software Engineer",
+   "job_id": "R-423954",
+   "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Louisville-KY/Senior-Full-Stack-Software-Engineer_R-423954",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 15:03 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Zillow",
+   "role": "Software Development Engineer, Full Stack",
+   "job_id": "P752252",
+   "url": "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Software-Development-Engineer--Full-Stack_P752252-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 15:00 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
   {
    "company": "State Street",
    "role": "QA Automation Engineer II, Officer",
@@ -22,7 +58,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 14:21 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
@@ -58,7 +94,19 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 14:10 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Nasdaq",
+   "role": "QA Test Analyst",
+   "job_id": "4536562009",
+   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4536562009",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 14:09 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
@@ -94,7 +142,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 14:04 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
@@ -586,7 +634,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-23 18:43 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-23"
   },
   {
@@ -1018,7 +1066,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-22 12:48 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-22"
   },
   {
@@ -1126,7 +1174,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-22 12:38 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-22"
   },
   {
