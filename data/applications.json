@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-24 13:40 ET",
+ "updated": "2026-12-24 14:10 ET",
  "applications": [
+  {
+   "company": "Block",
+   "role": "Software Engineer, Bank Rails (Seattle L5)",
+   "job_id": "5509010008",
+   "url": "https://job-boards.greenhouse.io/block/jobs/5509010008",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 14:08 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Block",
+   "role": "Software Engineer, Bank Rails (Seattle L4)",
+   "job_id": "5509033008",
+   "url": "https://job-boards.greenhouse.io/block/jobs/5509033008",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 14:05 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Triumph",
+   "role": "Senior Software Engineer (Mobile)",
+   "job_id": "874cc368-e4cf-4922-b6cf-6b67e88ebe40",
+   "url": "https://jobs.ashbyhq.com/triumph-arcade/874cc368-e4cf-4922-b6cf-6b67e88ebe40",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 14:04 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
   {
    "company": "Cox Automotive",
    "role": "Software Engineer II",
@@ -94,7 +130,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 13:06 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
@@ -754,7 +790,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-22 13:24 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-22"
   },
   {
