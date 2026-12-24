@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24 12:41 ET",
+ "updated": "2026-12-24 13:08 ET",
  "applications": [
+  {
+   "company": "ElevenLabs",
+   "role": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+   "job_id": "e4e0450f-d139-4f8e-b210-2f326a680d90",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 13:06 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
   {
    "company": "Hagerty",
    "role": "Software Engineer",
@@ -10,7 +22,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 12:32 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
@@ -22,7 +34,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 12:25 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
@@ -34,7 +46,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 12:21 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
@@ -46,6 +58,18 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 12:14 ET",
    "applied_by": "Workday Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Wurl (AppLovin)",
+   "role": "Senior Software Engineer, Ad Platform",
+   "job_id": "4731769006",
+   "url": "https://job-boards.greenhouse.io/wurljobs/jobs/4731769006",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 12:08 ET",
+   "applied_by": "",
    "reply_status": "",
    "date": "2026-12-24"
   },
@@ -58,7 +82,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 12:07 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
@@ -70,7 +94,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 12:06 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
@@ -82,7 +106,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 12:05 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-24"
   },
   {
