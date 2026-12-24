@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-24 14:10 ET",
+ "updated": "2026-12-24 14:38 ET",
  "applications": [
+  {
+   "company": "State Street",
+   "role": "QA Automation Engineer II, Officer",
+   "job_id": "R-796444",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/QA-Automation-Engineer-II--Officer_R-796444",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 14:25 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "CVS Health",
+   "role": "Software Development Engineer (Front End & API)",
+   "job_id": "R1130735",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Connecticut/Software-Development-Engineer--Front-End---API-_R1130735",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 14:21 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Mastercard",
+   "role": "Software Engineer II (Transactions, Core Payments)",
+   "job_id": "R-290657",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-II_R-290657",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 14:18 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "State Street",
+   "role": "Software Engineering & Development, Officer",
+   "job_id": "R-802570",
+   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineering---Development--Off_R-802570-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 14:14 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Target",
+   "role": "Sr Engineer - Stores & Supply Chain",
+   "job_id": "R0000476456",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-Engineer---Stores---Supply-Chain_R0000476456",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 14:10 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-24"
+  },
   {
    "company": "Block",
    "role": "Software Engineer, Bank Rails (Seattle L5)",
