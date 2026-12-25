@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-25 10:07 ET",
+ "updated": "2026-12-25 10:37 ET",
  "applications": [
+  {
+   "company": "Northwestern Mutual",
+   "role": "Software Engineer II",
+   "job_id": "JR-46382",
+   "url": "https://northwesternmutual.wd5.myworkdayjobs.com/en-US/corporate-careers/job/Milwaukee-WI-Corporate/Software-Engineer-II_JR-46382",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 10:33 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "GEICO",
+   "role": "Senior Engineer - Java Platform & Applied AI",
+   "job_id": "R0067143",
+   "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Bethesda-MD/Senior-Engineer---Java-Platform---Applied-AI_R0067143",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 10:24 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Vestwell",
+   "role": "Senior Software Engineer",
+   "job_id": "8208700003",
+   "url": "https://job-boards.greenhouse.io/vestwell/jobs/8208700003",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 10:23 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Cribl",
+   "role": "Sr Software Engineer, Search",
+   "job_id": "64b02f05-5753-4224-a90b-076ce225ed60",
+   "url": "https://jobs.ashbyhq.com/cribl/64b02f05-5753-4224-a90b-076ce225ed60",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 10:23 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Epic Games",
+   "role": "Senior Backend Engineer, Dedicated Server Platform",
+   "job_id": "6291589004",
+   "url": "https://epicgames.com/careers/jobs/6291589004?gh_jid=6291589004",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 10:23 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Vestwell",
+   "role": "Software Engineer",
+   "job_id": "8209319003",
+   "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209319003",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 10:21 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Workday",
+   "role": "Software Engineer, Workday Orchestrate Platform",
+   "job_id": "JR-0112007",
+   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/USA-CA-Pleasanton/Software-Engineer--Workday-Orchestrate-Platform_JR-0112007-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 10:20 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "ElevenLabs",
+   "role": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+   "job_id": "ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 10:20 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
   {
    "company": "Wispr Flow",
    "role": "Mobile Product Engineer, Android",
