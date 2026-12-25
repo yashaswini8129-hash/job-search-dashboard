@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-24 16:11 ET",
+ "updated": "2026-12-25 08:11 ET",
  "applications": [
+  {
+   "company": "Shipt",
+   "role": "Engineer (Catalog)",
+   "job_id": "R4390",
+   "url": "https://shipt.wd1.myworkdayjobs.com/en-US/Shipt_External/job/Birmingham-AL/Engineer_R4390",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 17:18 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Target",
+   "role": "Sr Android Engineer - Flagship Mobile App",
+   "job_id": "R0000476627",
+   "url": "https://target.wd5.myworkdayjobs.com/en-US/targetcareers/job/7000-Target-Pkwy-NNCD-0375-Brooklyn-ParkMN-55445/Sr-Android-Engineer---Flagship-Mobile-App_R0000476627",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 17:14 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Citi",
+   "role": "Full Stack Java Engineer - Assistant Vice President",
+   "job_id": "261011714",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Jersey-City-New-Jersey-United-States/Full-Stack-Java-Engineer---Assistant-Vice-President_261011714",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 17:10 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Citi",
+   "role": "Full Stack Java and Angular Developer",
+   "job_id": "261014332",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Irving-Texas-United-States/Full-Stack-Java-and-Angular-Developer_261014332",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 17:05 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "GEICO",
+   "role": "Senior Software Engineer- Sales Engineering",
+   "job_id": "R0067085",
+   "url": "https://geico.wd1.myworkdayjobs.com/en-US/External/job/Palo-Alto-CA/Senior-Software-Engineer--Sales-Engineering_R0067085",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 17:02 ET",
+   "applied_by": "",
+   "reply_status": "Other - WOTC survey",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Raymond James",
+   "role": "Senior Engineer, Applications Development (Java/Spring Boot)",
+   "job_id": "R-0013993",
+   "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondJamesCareers/job/Saint-Petersburg-Florida---United-States/Senior-Engineer--Applications-Development_R-0013993",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 16:58 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Axon",
+   "role": "Full Stack Software Engineer I, Marketplace",
+   "job_id": "8242781003",
+   "url": "https://job-boards.greenhouse.io/axon/jobs/8242781003",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 16:56 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
+  {
+   "company": "Kohl's",
+   "role": "Full Stack Senior Software Engineer",
+   "job_id": "R523337",
+   "url": "https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Kohls-Corporate-Offices-0900/Full-Stack-Senior-Software-Engineer_R523337-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-24 16:19 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-24"
+  },
   {
    "company": "Allegion",
    "role": "Senior Full Stack Software Engineer",
@@ -334,7 +430,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 12:32 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
@@ -1455,14 +1551,14 @@
   },
   {
    "company": "Andesite",
-   "role": "unknown (confirmation email only)",
+   "role": "Software Engineer - Full Stack",
    "job_id": "",
    "url": "",
    "site": "Greenhouse (via Sorce forwarder)",
    "status": "Submitted",
    "submitted_at": "2026-12-22 11:48 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-22"
   },
   {
