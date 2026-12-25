@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-25 13:36 ET",
+ "updated": "2026-12-25 14:08 ET",
  "applications": [
+  {
+   "company": "Citi",
+   "role": "Java Full Stack Developer - Assistant Vice President",
+   "job_id": "261011861",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/New-Castle-Delaware-United-States/Java-Full-Stack-Developer---Assistant-Vice-President_261011861",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 14:04 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Senior Full-Stack Engineer - DL Automation Platform",
+   "job_id": "JR2025638",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Full-Stack-Engineer---DL-Automation-Platform_JR2025638",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 14:02 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Senior System Software Engineer",
+   "job_id": "JR2029610",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-System-Software-Engineer_JR2029610",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 13:59 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Guidewire",
+   "role": "Software Engineer III - Cloud Platform",
+   "job_id": "JR_15501",
+   "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---San-Mateo-CA/Software-Engineer-III---Cloud-Platform_JR_15501",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 13:57 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "U.S. Bank",
+   "role": "BTIG: Technology, Software Development Engineer in TEST (SDET), Vice President",
+   "job_id": "2026-0038045",
+   "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/New-York-NY/BTIG--Technology--Software-Development-Engineer-in-TEST--SDET---Vice-President_2026-0038045",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 13:53 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Abbott",
+   "role": "Sr. IT Quality Engineer",
+   "job_id": "31166825",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/Sr-IT-Quality-Engineer_31166825",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 13:49 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Citi",
+   "role": "CitiFX Velocity Senior C# Developer - C13",
+   "job_id": "261016565",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/New-York-New-York-United-States/CitiFX-Velocity-Senior-C--Developer---C13_261016565",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 13:46 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Citi",
+   "role": "Digital Android Software Engineer",
+   "job_id": "261011577",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Digital-Android-Software-Engineer_261011577-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 13:43 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Gartner",
+   "role": "Full stack Software Engineer - Gartner Conferences & Marketing",
+   "job_id": "116798",
+   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Irving-TX/Full-stack-Software-Engineer---Gartner-Conferences---Marketing_116798",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 13:39 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
   {
    "company": "IQVIA",
    "role": "Senior Software Engineer (React and AWS), Remote IQVIA Digital",
@@ -10,7 +118,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 13:35 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-25"
   },
   {
@@ -34,7 +142,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 13:24 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-25"
   },
   {
@@ -46,7 +154,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 13:20 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-25"
   },
   {
@@ -58,7 +166,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 13:13 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-25"
   },
   {
@@ -70,7 +178,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 13:08 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-25"
   },
   {
@@ -82,7 +190,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 13:02 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-25"
   },
   {
