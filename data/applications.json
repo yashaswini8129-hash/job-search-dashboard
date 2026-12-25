@@ -1,6 +1,174 @@
 {
- "updated": "2026-12-25 12:38 ET",
+ "updated": "2026-12-25 13:10 ET",
  "applications": [
+  {
+   "company": "Equinix",
+   "role": "Senior Associate Engineer, Product Software",
+   "job_id": "JR-164809",
+   "url": "https://equinix.wd1.myworkdayjobs.com/External/job/Dallas-Infomart-Office-DAI/Senior-Associate-Engineer--Product-Software_JR-164809",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 13:08 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Deutsche Bank",
+   "role": "Senior Engineer",
+   "job_id": "R0461213",
+   "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Cary-3000-CentreGreen-Way/Senior-Engineer_R0461213",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 13:02 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Workday",
+   "role": "Software Development Engineer - Document Intelligence",
+   "job_id": "JR-0107516",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CA-Pleasanton/Software-Development-Engineer---Document-Intelligence_JR-0107516",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:56 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Workday",
+   "role": "Software Engineer/Senior Software Engineer - AI Platform (Agent Cell)",
+   "job_id": "JR-0109507",
+   "url": "https://workday.wd5.myworkdayjobs.com/Workday/job/USA-CO-Boulder/Software-Engineer-Senior-Software-Engineer---AI-Platform--Agent-Runtime-_JR-0109507",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:53 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Citi",
+   "role": "Senior Python Engineer",
+   "job_id": "26997754",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Senior-Python-Engineer_26997754-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:50 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Senior Cloud Software Engineer, DGXC Data Services",
+   "job_id": "JR2003389",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Software-Engineer--DGXC-Data-Services_JR2003389",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:47 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "CVS Health",
+   "role": "Senior AI Engineer",
+   "job_id": "R1067722",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Senior-Software-Engineer---AI---Cloud-Platforms_R1067722",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:45 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Axon",
+   "role": "Full Stack Software Engineer I, Partner Portal & Admin",
+   "job_id": "8242783003",
+   "url": "https://job-boards.greenhouse.io/axon/jobs/8242783003",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:45 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "NiCE",
+   "role": "AI Software Engineer",
+   "job_id": "5077588101",
+   "url": "https://boards.eu.greenhouse.io/nice/jobs/5077588101?gh_jid=5077588101",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:44 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Cloud Services Software Engineer",
+   "job_id": "JR2028162",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Cloud-Services-Software-Engineer_JR2028162",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:43 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "NiCE",
+   "role": "Senior Software Engineer, AI, Actimize",
+   "job_id": "5056555101",
+   "url": "https://boards.eu.greenhouse.io/nice/jobs/5056555101?gh_jid=5056555101",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:43 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Airwallex",
+   "role": "Software Engineer, AI Tooling",
+   "job_id": "bd91b283-8de0-41bd-aba4-8cae281808a7",
+   "url": "https://jobs.ashbyhq.com/airwallex/bd91b283-8de0-41bd-aba4-8cae281808a7",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:42 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Baseten",
+   "role": "Frontend Engineer",
+   "job_id": "1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
+   "url": "https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:42 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Astronomer",
+   "role": "Software Engineer, AI Orchestration (OSS) - Bay Area",
+   "job_id": "713d8209-b6be-4146-8032-db9748f06b58",
+   "url": "https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:41 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
   {
    "company": "Citi",
    "role": "Senior Full Stack .NET Software Engineer",
@@ -10,7 +178,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 12:26 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-25"
   },
   {
@@ -22,7 +190,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 12:23 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-25"
   },
   {
@@ -34,7 +202,19 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 12:19 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-25"
+  },
+  {
+   "company": "Brex",
+   "role": "Senior Software Engineer, Cloud Infrastructure",
+   "job_id": "8983662002",
+   "url": "https://www.brex.com/careers/8983662002?gh_jid=8983662002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-25 12:18 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-25"
   },
   {
