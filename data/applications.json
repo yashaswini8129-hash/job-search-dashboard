@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-26 10:34 ET",
+ "updated": "2026-12-26 12:36 ET",
  "applications": [
+  {
+   "company": "athenahealth",
+   "role": "Senior Software Engineer, Patient Record and Insights",
+   "job_id": "R15745",
+   "url": "https://athenahealth.wd1.myworkdayjobs.com/en-US/External/job/Boston-MA/Senior-Software-Engineer--Patient-Record-and-Insights_R15745",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-26 12:34 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "CrowdStrike",
+   "role": "Sr. Software Engineer, MarTech (Remote)",
+   "job_id": "R25100",
+   "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote/Sr-Data-Engineer---CDP--Remote-_R25100",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-26 12:31 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-26"
+  },
+  {
+   "company": "ClickHouse",
+   "role": "Senior Software Engineer - Cloud Infrastructure",
+   "job_id": "77bd10be-b4f0-4ca7-8e64-403be164a0da",
+   "url": "https://jobs.ashbyhq.com/clickhouse/77bd10be-b4f0-4ca7-8e64-403be164a0da",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-26 12:30 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-26"
+  },
   {
    "company": "NVIDIA",
    "role": "Senior Full-stack Software Engineer \u2013 Verification Data and Visualization Platform",
@@ -10,7 +46,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-26 10:20 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-26"
   },
   {
@@ -1762,7 +1798,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-23 11:02 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-23"
   },
   {
