@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 08:08 ET",
+ "updated": "2026-12-28 16:08 ET",
  "applications": [
   {
    "company": "Comcast",
@@ -250,7 +250,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-26 09:23 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-26"
   },
   {
@@ -394,7 +394,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 13:28 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-25"
   },
   {
@@ -538,7 +538,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 12:44 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-25"
   },
   {
@@ -1042,7 +1042,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 16:58 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
@@ -1534,7 +1534,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 11:20 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
@@ -1642,7 +1642,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 09:47 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
@@ -1654,7 +1654,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 09:45 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
@@ -6240,6 +6240,18 @@
    "applied_by": "",
    "reply_status": "Rejected",
    "date": "2026-12-10"
+  },
+  {
+   "company": "Braze",
+   "role": "Senior Software Engineer II, Decisioning Studio Integrations Team",
+   "job_id": "",
+   "url": "",
+   "site": "unknown",
+   "status": "Submitted",
+   "submitted_at": "2026-12-09 00:05 ET",
+   "applied_by": "unknown",
+   "reply_status": "Rejected",
+   "date": "2026-12-09"
   },
   {
    "company": "T. Rowe Price",
