@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-29 18:05 ET",
+ "updated": "2026-12-29 18:38 ET",
  "applications": [
+  {
+   "company": "Netflix",
+   "role": "Software Engineer 5 - Creative Studio",
+   "job_id": "790319816797",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319816797",
+   "site": "Netflix (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 18:24 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Netflix",
+   "role": "Software Engineer 4 - Data Foundations",
+   "job_id": "790320199894",
+   "url": "https://explore.jobs.netflix.net/careers/job/790320199894",
+   "site": "Netflix (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 18:22 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Penguin Random House",
+   "role": "Senior Developer, .NET/C#, Penguin Random House (Open to Remote) ",
+   "job_id": "744000166020987",
+   "url": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000166020987",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 18:22 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "SAP",
+   "role": "Senior Application Engineering, Supply Chain Management Autonomous Suite, Palo Alto",
+   "job_id": "744000166782079",
+   "url": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000166782079",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 18:21 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Oracle",
+   "role": "Senior Platform Software Engineer",
+   "job_id": "346775",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/346775",
+   "site": "Oracle Cloud (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 18:20 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-29"
+  },
   {
    "company": "City of Philadelphia",
    "role": "Senior Software Engineer \u2013 Mobile Development (Android) ",
