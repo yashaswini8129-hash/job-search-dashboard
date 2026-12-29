@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 15:40 ET",
+ "updated": "2026-12-29 16:13 ET",
  "applications": [
   {
    "company": "City of Philadelphia",
@@ -10,7 +10,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 15:34 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-29"
   },
   {
@@ -22,7 +22,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 15:32 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-29"
   },
   {
@@ -34,7 +34,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 15:31 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-29"
   },
   {
@@ -46,7 +46,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 15:30 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-29"
   },
   {
@@ -58,7 +58,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 15:30 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-29"
   },
   {
@@ -70,7 +70,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 15:29 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-29"
   },
   {
@@ -82,7 +82,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 15:28 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-29"
   },
   {
@@ -90,6 +90,30 @@
    "role": "Software Engineer, Cluster Scalability",
    "job_id": "8416855",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8416855",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 15:28 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Cell Signaling Technology",
+   "role": "Bioinformatics Software Engineer III",
+   "job_id": "4729940006",
+   "url": "https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4729940006",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 15:28 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Braze",
+   "role": "Senior Software Engineer II, BrazeAI Operator",
+   "job_id": "8430867",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8430867",
    "site": "Greenhouse",
    "status": "Submitted",
    "submitted_at": "2026-12-29 15:28 ET",
@@ -106,7 +130,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 15:27 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-29"
   },
   {
