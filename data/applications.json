@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 14:13 ET",
+ "updated": "2026-12-29 15:06 ET",
  "applications": [
   {
    "company": "Periodic Labs",
@@ -130,7 +130,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 09:49 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "Confirmation received",
+   "reply_status": "Closed - filled",
    "date": "2026-12-29"
   },
   {
@@ -5182,7 +5182,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-16 13:27 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-16"
   },
   {
