@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 13:09 ET",
+ "updated": "2026-12-29 14:13 ET",
  "applications": [
   {
    "company": "Periodic Labs",
@@ -6895,6 +6895,18 @@
    "job_id": "31165827",
    "url": "",
    "site": "Workday (via Sorce forwarder)",
+   "status": "Submitted",
+   "submitted_at": "",
+   "applied_by": "",
+   "reply_status": "Rejected",
+   "date": ""
+  },
+  {
+   "company": "Pearson",
+   "role": "Software Engineer III",
+   "job_id": "",
+   "url": "",
+   "site": "Oracle Cloud",
    "status": "Submitted",
    "submitted_at": "",
    "applied_by": "",
