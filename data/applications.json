@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-29 09:42 ET",
+ "updated": "2026-12-29 10:16 ET",
  "applications": [
+  {
+   "company": "Avery Dennison",
+   "role": "Software Engineer II (Hybrid - 2x/week)",
+   "job_id": "744000168606755",
+   "url": "https://jobs.smartrecruiters.com/AveryDennison/744000168606755",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 09:51 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Cricut",
+   "role": "Software QA Engineer",
+   "job_id": "744000167018530",
+   "url": "https://jobs.smartrecruiters.com/Cricut/744000167018530",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 09:49 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Aledade",
+   "role": "Software Engineer II-  Front End",
+   "job_id": "c77bdfe2-2c17-45c5-9bc9-96b5b852e940",
+   "url": "https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940",
+   "site": "Lever",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 09:47 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Poshmark",
+   "role": "Senior Software Engineer, Full Stack",
+   "job_id": "a29e886d-335c-4945-95a5-8351a0d7d2dd",
+   "url": "https://jobs.ashbyhq.com/poshmark/a29e886d-335c-4945-95a5-8351a0d7d2dd",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 09:46 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "MaintainX",
+   "role": "Senior AI Platform Engineer",
+   "job_id": "73ac20a1-a834-4988-b4e8-6f02b854d0ce",
+   "url": "https://jobs.ashbyhq.com/maintainx/73ac20a1-a834-4988-b4e8-6f02b854d0ce",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 09:45 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Woven by Toyota",
+   "role": "Senior Software Engineer - Platform and Reliability",
+   "job_id": "f01f446a-d465-42e8-b495-084a57f91806",
+   "url": "https://jobs.lever.co/woven-by-toyota/f01f446a-d465-42e8-b495-084a57f91806",
+   "site": "Lever",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 09:44 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "NewtonX",
+   "role": "Senior Backend Engineer",
+   "job_id": "73094430-16ea-4eaf-a1b7-a942724250c6",
+   "url": "https://jobs.ashbyhq.com/newtonx/73094430-16ea-4eaf-a1b7-a942724250c6",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 09:44 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Maybern",
+   "role": "Senior Software Engineer,  Platform",
+   "job_id": "441396cd-37db-431d-93cc-de47967edb32",
+   "url": "https://jobs.ashbyhq.com/maybern/441396cd-37db-431d-93cc-de47967edb32",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 09:43 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
   {
    "company": "Triumph (Triumph Labs Inc)",
    "role": "Senior Software Engineer (Product Platform)",
@@ -10,7 +106,31 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 09:42 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Fervo Energy",
+   "role": "Software Engineer, Enterprise Applications",
+   "job_id": "4570121009",
+   "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4570121009",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 09:42 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "GitLab",
+   "role": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+   "job_id": "8973357002",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 09:41 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-29"
   },
   {
@@ -22,7 +142,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 09:41 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-29"
   },
   {
