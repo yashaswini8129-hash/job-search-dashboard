@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 22:09 ET",
+ "updated": "2026-12-29 08:10 ET",
  "applications": [
   {
    "company": "Domino's",
@@ -994,7 +994,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 10:47 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-25"
   },
   {
@@ -1246,7 +1246,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 15:40 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
@@ -1294,7 +1294,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 15:19 ET",
    "applied_by": "",
-   "reply_status": "Other - WOTC survey",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
