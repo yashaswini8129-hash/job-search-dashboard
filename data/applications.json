@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 08:10 ET",
+ "updated": "2026-12-29 09:12 ET",
  "applications": [
   {
    "company": "Domino's",
@@ -322,7 +322,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-26 09:45 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-26"
   },
   {
@@ -1258,7 +1258,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 15:33 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
