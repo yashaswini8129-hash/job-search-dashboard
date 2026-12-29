@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 16:13 ET",
+ "updated": "2026-12-29 17:11 ET",
  "applications": [
   {
    "company": "City of Philadelphia",
@@ -3790,7 +3790,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-21 13:35 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-21"
   },
   {
