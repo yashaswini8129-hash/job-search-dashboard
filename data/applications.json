@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-30 09:13 ET",
+ "updated": "2026-12-30 09:38 ET",
  "applications": [
+  {
+   "company": "Fanatics Inc.",
+   "role": "Senior Software Engineer - Mobile/Kotlin",
+   "job_id": "4558004009",
+   "url": "https://job-boards.greenhouse.io/fanaticsinc/jobs/4558004009",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:38 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Zinnia",
+   "role": "Software Engineer III",
+   "job_id": "4732993006",
+   "url": "https://job-boards.greenhouse.io/zinnia/jobs/4732993006",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:38 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Reddit",
+   "role": "Software Engineer, Infrastructure Engineering",
+   "job_id": "8337444",
+   "url": "https://job-boards.greenhouse.io/reddit/jobs/8337444",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:37 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "MongoDB",
+   "role": "Software Engineer 3, Atlas Agent Engine",
+   "job_id": "8366703",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8366703",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:36 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer",
+   "job_id": "9003112002",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/9003112002?gh_jid=9003112002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:35 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Netflix",
+   "role": "Software Engineer L4, Media Infra Systems & Observability",
+   "job_id": "790320175578",
+   "url": "https://explore.jobs.netflix.net/careers/job/790320175578?microsite=netflix.com",
+   "site": "Netflix (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:35 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Snowflake",
+   "role": "Senior Software Engineer, Compute Service",
+   "job_id": "95b87897-68dc-47c0-a4c0-2320d36dafac",
+   "url": "https://jobs.ashbyhq.com/snowflake/95b87897-68dc-47c0-a4c0-2320d36dafac",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:35 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Notion",
+   "role": "Software Engineer, Collections Infra",
+   "job_id": "0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f",
+   "url": "https://jobs.ashbyhq.com/notion/0fb1f7e2-ffe4-433c-a27d-62fa7f1d880f",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:35 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Mirantis",
+   "role": "Senior Software Engineer \u2014 Integrations & AI Agents",
+   "job_id": "744000162220659",
+   "url": "https://jobs.smartrecruiters.com/Mirantis/744000162220659",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:34 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
   {
    "company": "Netflix",
    "role": "Software Engineer 5 - Creative Studio",
@@ -83,6 +191,18 @@
    "submitted_at": "2026-12-29 15:32 ET",
    "applied_by": "Lever & Ashby Applier",
    "reply_status": "Confirmation received",
+   "date": "2026-12-29"
+  },
+  {
+   "company": "Mednet",
+   "role": "Senior Full Stack Engineer",
+   "job_id": "7dfb6143-182a-49f0-b232-46bf1ded0da1",
+   "url": "https://jobs.ashbyhq.com/mednet/7dfb6143-182a-49f0-b232-46bf1ded0da1",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-29 15:31 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
    "date": "2026-12-29"
   },
   {
