@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 21:10 ET",
+ "updated": "2026-12-30 08:07 ET",
  "applications": [
   {
    "company": "Netflix",
@@ -874,7 +874,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 14:09 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-25"
   },
   {
@@ -1402,7 +1402,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 11:03 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-25"
   },
   {
@@ -1858,7 +1858,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 14:10 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
@@ -1930,7 +1930,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 13:24 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
@@ -1954,7 +1954,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 13:18 ET",
    "applied_by": "Workday Applier",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
