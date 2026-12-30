@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-30 12:07 ET",
+ "updated": "2026-12-30 12:43 ET",
  "applications": [
+  {
+   "company": "Oracle",
+   "role": "Senior Software Engineer, Core Infrastructure - Nashville",
+   "job_id": "351325",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351325",
+   "site": "Oracle Cloud (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 12:23 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Sciforium",
+   "role": "Software Engineer, Fullstack",
+   "job_id": "b5c36095-9588-437e-ab75-f46925517b0c",
+   "url": "https://jobs.ashbyhq.com/Sciforium/b5c36095-9588-437e-ab75-f46925517b0c",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 12:21 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
   {
    "company": "Oracle",
    "role": "Platform Software Engineer",
