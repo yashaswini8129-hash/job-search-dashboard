@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-30 16:09 ET",
+ "updated": "2026-12-30 18:35 ET",
  "applications": [
+  {
+   "company": "Oracle",
+   "role": "Senior Software Engineer, Platform - Nashville",
+   "job_id": "351322",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351322",
+   "site": "Oracle Cloud (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 18:32 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Netflix",
+   "role": "Software Engineer 5 - Ads Signals & Targeting",
+   "job_id": "790319856035",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319856035",
+   "site": "Netflix (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 18:29 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Distyl",
+   "role": "Full-stack Engineer",
+   "job_id": "f49a041e-de9d-4bf3-9500-18e30908202b",
+   "url": "https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 18:29 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Wayve",
+   "role": "Full Stack Software Engineer, Evaluation Tools",
+   "job_id": "6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31",
+   "url": "https://jobs.ashbyhq.com/wayve/6e64fd52-6f14-4d73-8d8a-0a31d7ad1f31",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 18:29 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Spring Health",
+   "role": "Senior Software Engineer II, AI Transformation",
+   "job_id": "4dfb879b-fd23-4e1e-aff7-85463ad8a47f",
+   "url": "https://jobs.ashbyhq.com/deaa6ad2-d184-436b-b69e-17f761da1d94/4dfb879b-fd23-4e1e-aff7-85463ad8a47f",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 18:28 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Cloaked",
+   "role": "Senior Software Engineer (Full Stack & Backend)",
+   "job_id": "b2d69258-7b81-4c4a-87fd-0ec93fde99ad",
+   "url": "https://jobs.ashbyhq.com/cloaked/b2d69258-7b81-4c4a-87fd-0ec93fde99ad",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 18:28 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-30"
+  },
   {
    "company": "SonarSource",
    "role": "Full Stack Engineer",
