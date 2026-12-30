@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-30 09:38 ET",
+ "updated": "2026-12-30 10:11 ET",
  "applications": [
+  {
+   "company": "Oracle",
+   "role": "Platform Software Engineer",
+   "job_id": "352766",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/352766",
+   "site": "Oracle Cloud (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:43 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Mirantis",
+   "role": "Senior Software Engineer, UI",
+   "job_id": "744000161110249",
+   "url": "https://jobs.smartrecruiters.com/Mirantis/744000161110249",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:41 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "AbbVie",
+   "role": "Associate Full-Stack Software Engineer II",
+   "job_id": "3743990017239216",
+   "url": "https://jobs.smartrecruiters.com/Abbvie/3743990017239216",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:39 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-30"
+  },
   {
    "company": "Fanatics Inc.",
    "role": "Senior Software Engineer - Mobile/Kotlin",
@@ -10,7 +46,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-30 09:38 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-30"
   },
   {
@@ -22,7 +58,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-30 09:38 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-30"
   },
   {
@@ -34,7 +70,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-30 09:37 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-30"
   },
   {
@@ -46,7 +82,19 @@
    "status": "Submitted",
    "submitted_at": "2026-12-30 09:36 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-30"
+  },
+  {
+   "company": "Aledade",
+   "role": "Senior Software Engineer II- Full Stack",
+   "job_id": "459b9045-d802-4aec-8e39-df93c9984671",
+   "url": "https://jobs.lever.co/aledade/459b9045-d802-4aec-8e39-df93c9984671",
+   "site": "Lever",
+   "status": "Submitted",
+   "submitted_at": "2026-12-30 09:36 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
    "date": "2026-12-30"
   },
   {
@@ -58,7 +106,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-30 09:35 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-30"
   },
   {
@@ -70,7 +118,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-30 09:35 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-30"
   },
   {
@@ -82,7 +130,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-30 09:35 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-30"
   },
   {
@@ -94,7 +142,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-30 09:35 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-30"
   },
   {
@@ -106,7 +154,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-30 09:34 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-30"
   },
   {
@@ -202,7 +250,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-29 15:31 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Rejected",
    "date": "2026-12-29"
   },
   {
@@ -1906,7 +1954,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-24 15:03 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-24"
   },
   {
