@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-31 08:08 ET",
+ "updated": "2026-12-31 09:39 ET",
  "applications": [
+  {
+   "company": "Netflix",
+   "role": "Software Engineer \u2013 Model Development and Management, AI Platform",
+   "job_id": "790319899435",
+   "url": "https://explore.jobs.netflix.net/careers/job/790319899435",
+   "site": "Netflix (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 09:37 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Tabs",
+   "role": "Revenue Engineer",
+   "job_id": "71d09496-d54b-463e-83e7-b550a71df996",
+   "url": "https://jobs.ashbyhq.com/Tabs/71d09496-d54b-463e-83e7-b550a71df996",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 09:37 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Zoox",
+   "role": "Software Engineer - Perception Metrics Platform",
+   "job_id": "c8bf3861-22f7-4c78-a055-f173dbdaf452",
+   "url": "https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452",
+   "site": "Lever",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 09:36 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Aledade",
+   "role": "Senior Data Platform Engineer II (Snowflake)",
+   "job_id": "797e906f-de6b-4f7b-b9f1-c1a5b26f6397",
+   "url": "https://jobs.lever.co/aledade/797e906f-de6b-4f7b-b9f1-c1a5b26f6397",
+   "site": "Lever",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 09:34 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2026-12-31"
+  },
   {
    "company": "Oracle",
    "role": "Senior Platform Software Engineer - Agentic AI Project",
