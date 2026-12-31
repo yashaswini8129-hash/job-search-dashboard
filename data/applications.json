@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31 09:39 ET",
+ "updated": "2026-12-31 10:16 ET",
  "applications": [
+  {
+   "company": "U.S. Bank",
+   "role": "Senior Software Engineer (Frontend Architecture)",
+   "job_id": "2026-0038177",
+   "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Hopkins-MN/Senior-Software-Engineer--Frontend-Architecture-_2026-0038177",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 09:46 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Salesforce",
+   "role": "Software Engineering SMTS",
+   "job_id": "JR357622",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR357622",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 09:43 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
   {
    "company": "Netflix",
    "role": "Software Engineer \u2013 Model Development and Management, AI Platform",
@@ -22,7 +46,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-31 09:37 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-31"
   },
   {
@@ -34,7 +58,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-31 09:36 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-31"
   },
   {
@@ -46,7 +70,19 @@
    "status": "Submitted",
    "submitted_at": "2026-12-31 09:34 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Formic",
+   "role": "Full Stack Software Engineer - Robotics",
+   "job_id": "4736745006",
+   "url": "https://job-boards.greenhouse.io/formic/jobs/4736745006",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 09:34 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-31"
   },
   {
