@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 19:08 ET",
+ "updated": "2026-12-31 08:08 ET",
  "applications": [
   {
    "company": "Oracle",
@@ -1258,7 +1258,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-26 09:30 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-26"
   },
   {
@@ -1666,7 +1666,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-25 12:19 ET",
    "applied_by": "",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-25"
   },
   {
