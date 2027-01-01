@@ -1,6 +1,126 @@
 {
- "updated": "2027-01-01 15:35 ET",
+ "updated": "2027-01-01 16:06 ET",
  "applications": [
+  {
+   "company": "Gusto",
+   "role": "Senior Software Engineer, AI Security (Enterprise Security)",
+   "job_id": "8417534",
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8417534",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:38 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Zynga",
+   "role": "Full-Stack Developer (PHP, Unity, gaming experience) - Game of Thrones Slots",
+   "job_id": "6279730004",
+   "url": "https://job-boards.greenhouse.io/zyngacareers/jobs/6279730004",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:36 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "fairlife",
+   "role": "Software Developer",
+   "job_id": "5326355007",
+   "url": "https://job-boards.greenhouse.io/fairlife/jobs/5326355007",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:35 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Recursion",
+   "role": "Senior Platform Engineer",
+   "job_id": "8477651",
+   "url": "https://job-boards.greenhouse.io/recursionpharmaceuticals/jobs/8477651",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:35 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Brain Corp",
+   "role": "Senior Software Engineer, AI Enablement",
+   "job_id": "8997745002",
+   "url": "https://www.braincorp.com/open-positions?gh_jid=8997745002",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:34 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Endor Labs",
+   "role": "Sr Software Engineer, Growth",
+   "job_id": "4762342005",
+   "url": "https://job-boards.greenhouse.io/endorlabs/jobs/4762342005",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:33 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Geotab",
+   "role": "Senior AI Platform Developer",
+   "job_id": "5485516008",
+   "url": "https://job-boards.greenhouse.io/geotab/jobs/5485516008",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:33 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Fastly",
+   "role": "Senior Software Engineer, Platform Security",
+   "job_id": "8260034",
+   "url": "https://www.fastly.com/about/jobs/apply?gh_jid=8260034",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:32 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Endava",
+   "role": "Senior Software Engineer (.NET/C++)",
+   "job_id": "744000168606569",
+   "url": "https://jobs.smartrecruiters.com/Endava/744000168606569",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:31 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Hark",
+   "role": "Member of Technical Staff, Growth",
+   "job_id": "4548575009",
+   "url": "https://job-boards.greenhouse.io/hark/jobs/4548575009",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:30 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
   {
    "company": "Bellota Labs",
    "role": "Senior Software Engineer \u2014 Training & Marketing",
@@ -10,7 +130,7 @@
    "status": "Submitted",
    "submitted_at": "2027-01-01 15:29 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2027-01-01"
   },
   {
@@ -22,7 +142,7 @@
    "status": "Submitted",
    "submitted_at": "2027-01-01 15:28 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2027-01-01"
   },
   {
