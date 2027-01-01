@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-01 08:07 ET",
+ "updated": "2027-01-01 09:45 ET",
  "applications": [
+  {
+   "company": "Mercor",
+   "role": "Software Engineer, Frontier Data Products",
+   "job_id": "ae344099-3fde-4027-bfde-f953db8b4728",
+   "url": "https://jobs.ashbyhq.com/mercor/ae344099-3fde-4027-bfde-f953db8b4728",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:37 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Cyvl",
+   "role": "Senior Software Engineer",
+   "job_id": "6d54d136-033c-4f30-bda1-f8e040675c1d",
+   "url": "https://jobs.ashbyhq.com/cyvl/6d54d136-033c-4f30-bda1-f8e040675c1d",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:34 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2027-01-01"
+  },
   {
    "company": "Mirantis",
    "role": "Senior Software Engineer (Storage) - remote in the US",
@@ -8,7 +32,7 @@
    "url": "https://jobs.smartrecruiters.com/Mirantis/744000166532070",
    "site": "SmartRecruiters",
    "status": "Submitted",
-   "submitted_at": "2026-12-31 18:54 ET",
+   "submitted_at": "2026-12-31 18:53 ET",
    "applied_by": "Lever & Ashby Applier",
    "reply_status": "Confirmation received",
    "date": "2026-12-31"
