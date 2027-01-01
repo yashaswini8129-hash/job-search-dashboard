@@ -1,6 +1,30 @@
 {
- "updated": "2027-01-01 13:14 ET",
+ "updated": "2027-01-01 15:35 ET",
  "applications": [
+  {
+   "company": "Bellota Labs",
+   "role": "Senior Software Engineer \u2014 Training & Marketing",
+   "job_id": "26064b1b-19d1-4e05-94c3-5ab553264b31",
+   "url": "https://jobs.lever.co/bellotalabs/26064b1b-19d1-4e05-94c3-5ab553264b31",
+   "site": "Lever",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:29 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "EliseAI",
+   "role": "Senior Software Engineer",
+   "job_id": "623e129d-500d-4ec9-99ec-a4798d76621f",
+   "url": "https://jobs.ashbyhq.com/EliseAI/623e129d-500d-4ec9-99ec-a4798d76621f",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 15:28 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2027-01-01"
+  },
   {
    "company": "Anthropic",
    "role": "Product Engineer, Finetuning",
