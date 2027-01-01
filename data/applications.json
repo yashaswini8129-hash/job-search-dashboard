@@ -1,6 +1,138 @@
 {
- "updated": "2026-12-31 18:39 ET",
+ "updated": "2026-12-31 19:13 ET",
  "applications": [
+  {
+   "company": "Mirantis",
+   "role": "Senior Software Engineer (Storage) - remote in the US",
+   "job_id": "744000166532070",
+   "url": "https://jobs.smartrecruiters.com/Mirantis/744000166532070",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:54 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Current",
+   "role": "Senior Software Engineer, Applied Machine Learning",
+   "job_id": "8457954",
+   "url": "https://current.com/careers/open-positions/?id=8457954&gh_jid=8457954",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:52 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "WorkWhile",
+   "role": "Software Engineer, Backend (Worker Experience & Fintech)",
+   "job_id": "ddfcba4d-4ddf-4102-a18e-45e9cdaaa963",
+   "url": "https://jobs.ashbyhq.com/workwhilejobs/ddfcba4d-4ddf-4102-a18e-45e9cdaaa963",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:52 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Zilliz",
+   "role": "Senior Software Engineer, Cloud Reliability",
+   "job_id": "56f8831b-cf18-4260-8716-ab9a632ad335",
+   "url": "https://jobs.ashbyhq.com/zilliz/56f8831b-cf18-4260-8716-ab9a632ad335",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:51 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Modern Treasury",
+   "role": "Software Engineer - Infrastructure",
+   "job_id": "3fdb44fa-8285-4080-b840-bc645f8fef05",
+   "url": "https://jobs.ashbyhq.com/moderntreasury/3fdb44fa-8285-4080-b840-bc645f8fef05",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:51 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Bandwidth",
+   "role": "Sr. Data Platform Engineer",
+   "job_id": "8448132",
+   "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8448132",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:51 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Dropbox",
+   "role": "Infrastructure Software Engineer, Fleet Automation",
+   "job_id": "8522670",
+   "url": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:49 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Mirage",
+   "role": "Software Engineer, AI Developer Platform",
+   "job_id": "bb13a1bc-be92-4131-8391-d07413dd4a50",
+   "url": "https://jobs.ashbyhq.com/mirage/bb13a1bc-be92-4131-8391-d07413dd4a50",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:49 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Comcast",
+   "role": "Software Engineer (GoLang) - 2 Days ONSITE - Chicago, IL - FreeWheel",
+   "job_id": "R444249",
+   "url": "https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/IL---Chicago-350-N-Orleans-St-1300N/Software-Engineer--GoLang----2-Days-ONSITE---Chicago--IL---FreeWheel_R444249",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:49 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Method",
+   "role": "Senior Software Engineer",
+   "job_id": "235d2407-b51e-4dcb-b12f-e334af875555",
+   "url": "https://jobs.ashbyhq.com/method/235d2407-b51e-4dcb-b12f-e334af875555",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:46 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
+  {
+   "company": "Pave",
+   "role": "Senior Software Engineer, Fullstack, Compensation Planning",
+   "job_id": "4760384005",
+   "url": "https://job-boards.greenhouse.io/paveakatroveinformationtechnologies/jobs/4760384005",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2026-12-31 18:28 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2026-12-31"
+  },
   {
    "company": "Relay Robotics",
    "role": "Software Engineer ( Full-Stack, AI Native)",
@@ -10,7 +142,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-31 18:26 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2026-12-31"
   },
   {
