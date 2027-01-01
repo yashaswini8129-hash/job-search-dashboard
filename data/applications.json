@@ -1,6 +1,114 @@
 {
- "updated": "2027-01-01 09:45 ET",
+ "updated": "2027-01-01 10:14 ET",
  "applications": [
+  {
+   "company": "Black Forest Labs",
+   "role": "Member of Technical Staff - Model Serving / API Backend Engineer",
+   "job_id": "78d05e87-8200-4916-b616-6d67ee677012",
+   "url": "https://jobs.ashbyhq.com/black-forest-labs/78d05e87-8200-4916-b616-6d67ee677012",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:48 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Phylo",
+   "role": "Member of Technical Staff - Agent Engineer",
+   "job_id": "fd68f3cc-def2-4944-b339-01cf1e962e63",
+   "url": "https://jobs.ashbyhq.com/phylo/fd68f3cc-def2-4944-b339-01cf1e962e63",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:47 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "RadixArk",
+   "role": "Member of Technical Staff \u2014 AI Internal Tools",
+   "job_id": "1597599c-3f28-4ff1-892b-c4f0f5d0d88b",
+   "url": "https://jobs.ashbyhq.com/radixark/1597599c-3f28-4ff1-892b-c4f0f5d0d88b",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:47 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Aperia Solutions",
+   "role": ".Net Developer (Copilot Studio)",
+   "job_id": "5338600007",
+   "url": "https://job-boards.greenhouse.io/aperiasolutions/jobs/5338600007",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:47 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Liquid AI",
+   "role": "Member of Technical Staff - Compute Infrastructure & Security",
+   "job_id": "a596c7da-bfbe-4d6e-a469-dc346c977738",
+   "url": "https://jobs.ashbyhq.com/liquid-ai/a596c7da-bfbe-4d6e-a469-dc346c977738",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:46 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "RadixArk",
+   "role": "Member of Technical Staff \u2014 Backend/API Platform",
+   "job_id": "d15a572c-193d-4c30-b252-52d68e224672",
+   "url": "https://jobs.ashbyhq.com/radixark/d15a572c-193d-4c30-b252-52d68e224672",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:46 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Geotab",
+   "role": "Senior AI-Native Software Developer",
+   "job_id": "5506977008",
+   "url": "https://job-boards.greenhouse.io/geotab/jobs/5506977008",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:46 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Gartner",
+   "role": "Software Engineer \u2013 Applied AI (Python)",
+   "job_id": "108775",
+   "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Irving-TX/Software-Engineer---Python-Full-Stack_108775-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:46 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Endava",
+   "role": "Senior Developer (9614202)",
+   "job_id": "744000167247340",
+   "url": "https://jobs.smartrecruiters.com/Endava/744000167247340",
+   "site": "SmartRecruiters",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:45 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
   {
    "company": "Mercor",
    "role": "Software Engineer, Frontier Data Products",
@@ -10,7 +118,19 @@
    "status": "Submitted",
    "submitted_at": "2027-01-01 09:37 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "CLEAR",
+   "role": "Senior Software Engineer",
+   "job_id": "8486478",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8486478",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 09:35 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
    "date": "2027-01-01"
   },
   {
@@ -22,7 +142,7 @@
    "status": "Submitted",
    "submitted_at": "2027-01-01 09:34 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2027-01-01"
   },
   {
