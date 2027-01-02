@@ -1,6 +1,78 @@
 {
- "updated": "2027-01-01 19:06 ET",
+ "updated": "2027-01-02 10:08 ET",
  "applications": [
+  {
+   "company": "EliseAI",
+   "role": "Senior Software Engineer (Full Stack)",
+   "job_id": "f00ea573-6bf1-48bb-aca7-47b6817dbf36",
+   "url": "https://jobs.ashbyhq.com/EliseAI/f00ea573-6bf1-48bb-aca7-47b6817dbf36",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:06 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "Triumph (Triumph Labs Inc)",
+   "role": "Senior Software Engineer (Operations Technology & Automation)",
+   "job_id": "7b31e147-0a95-40a3-826e-373271fe2c88",
+   "url": "https://jobs.ashbyhq.com/triumph-arcade/7b31e147-0a95-40a3-826e-373271fe2c88",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:06 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "EliseAI",
+   "role": "Software Engineer (Full Stack and Mobile)",
+   "job_id": "d0f56380-d10a-4774-a6f0-5c6edadf72ce",
+   "url": "https://jobs.ashbyhq.com/EliseAI/d0f56380-d10a-4774-a6f0-5c6edadf72ce",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:05 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "Triumph (Triumph Labs Inc)",
+   "role": "Senior Software Engineer (AI Tooling)",
+   "job_id": "3043044a-d896-4c59-9c4a-9debf25839cb",
+   "url": "https://jobs.ashbyhq.com/triumph-arcade/3043044a-d896-4c59-9c4a-9debf25839cb",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:05 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "Nasdaq",
+   "role": "Senior Software Engineer, Developer Experience",
+   "job_id": "4536519009",
+   "url": "https://job-boards.greenhouse.io/nasdaq/jobs/4536519009",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:05 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "EliseAI",
+   "role": "Founding Senior Software Engineer | Healthcare",
+   "job_id": "73e01340-fef0-490b-8aec-11aa07806b9d",
+   "url": "https://jobs.ashbyhq.com/eliseai/73e01340-fef0-490b-8aec-11aa07806b9d",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:04 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
   {
    "company": "Sitetracker",
    "role": "Member of Technical Staff",
