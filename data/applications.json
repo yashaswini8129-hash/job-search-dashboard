@@ -1,6 +1,78 @@
 {
- "updated": "2027-01-01 18:43 ET",
+ "updated": "2027-01-01 19:06 ET",
  "applications": [
+  {
+   "company": "Sitetracker",
+   "role": "Member of Technical Staff",
+   "job_id": "c47a512e-ac60-4b37-a536-e25089cd5e3f",
+   "url": "https://jobs.lever.co/sitetracker/c47a512e-ac60-4b37-a536-e25089cd5e3f",
+   "site": "Lever",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 18:45 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Rescale",
+   "role": "Software Engineer, Money Team",
+   "job_id": "13c6317e-4b89-4b34-8f0f-4473db854bc6",
+   "url": "https://jobs.ashbyhq.com/rescale/13c6317e-4b89-4b34-8f0f-4473db854bc6",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 18:44 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Talkiatry",
+   "role": "Software Engineer DOLCE",
+   "job_id": "4343b2d6-b89f-4534-b208-515963523015",
+   "url": "https://jobs.ashbyhq.com/talkiatry/4343b2d6-b89f-4534-b208-515963523015",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 18:43 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "nCino",
+   "role": "Associate Software Engineer - AWS Platform",
+   "job_id": "4530620009",
+   "url": "https://job-boards.greenhouse.io/ncinoinc/jobs/4530620009",
+   "site": "Greenhouse",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 18:42 ET",
+   "applied_by": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Notion",
+   "role": "Software Engineer, Infrastructure Security",
+   "job_id": "6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+   "url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 18:41 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Sunday Robotics",
+   "role": "Developer Infrastructure Engineer",
+   "job_id": "cec429ef-0567-433a-9c48-d892e32f3700",
+   "url": "https://jobs.ashbyhq.com/sunday/cec429ef-0567-433a-9c48-d892e32f3700",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 18:41 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
   {
    "company": "Doma",
    "role": "Senior Platform Engineer",
@@ -10,7 +82,43 @@
    "status": "Submitted",
    "submitted_at": "2027-01-01 18:41 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Rainmaker",
+   "role": "Software Engineer, Infrastructure",
+   "job_id": "c7372b90-e7b3-4620-a6c1-d4ffd24c14e1",
+   "url": "https://jobs.ashbyhq.com/rainmaker/c7372b90-e7b3-4620-a6c1-d4ffd24c14e1",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 18:41 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Bretton AI",
+   "role": "Software Engineer, Infrastructure",
+   "job_id": "4216c365-eaff-4334-9e17-1554d8db80d3",
+   "url": "https://jobs.ashbyhq.com/brettonai/4216c365-eaff-4334-9e17-1554d8db80d3",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 18:40 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-01"
+  },
+  {
+   "company": "Agentio",
+   "role": "Software Engineer, Infrastructure",
+   "job_id": "f94d9651-dfc3-4dae-b7a7-d380fc4c3177",
+   "url": "https://jobs.ashbyhq.com/agentio/f94d9651-dfc3-4dae-b7a7-d380fc4c3177",
+   "site": "Ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-01 18:39 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
    "date": "2027-01-01"
   },
   {
@@ -22,7 +130,7 @@
    "status": "Submitted",
    "submitted_at": "2027-01-01 18:28 ET",
    "applied_by": "",
-   "reply_status": "",
+   "reply_status": "Confirmation received",
    "date": "2027-01-01"
   },
   {
