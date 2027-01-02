@@ -1,6 +1,42 @@
 {
- "updated": "2027-01-02 11:09 ET",
+ "updated": "2027-01-02 13:07 ET",
  "applications": [
+  {
+   "company": "Wealthsimple",
+   "role": "Senior Software Developer, Family Products",
+   "job_id": "8e3b93ba-4e96-47eb-8f88-d53bd1b1b225",
+   "url": "https://jobs.ashbyhq.com/wealthsimple/8e3b93ba-4e96-47eb-8f88-d53bd1b1b225",
+   "site": "ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 12:45 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "Charta Health",
+   "role": "Software Engineer",
+   "job_id": "bf18af86-1742-4c1a-93f8-4edbf3b15bd7",
+   "url": "https://jobs.ashbyhq.com/chartahealth/bf18af86-1742-4c1a-93f8-4edbf3b15bd7",
+   "site": "ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 12:44 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "Gray Swan AI",
+   "role": "Senior Software Engineer - Platform Infrastructure",
+   "job_id": "c138b218-30c4-4d08-ba4a-0db4fb64eb38",
+   "url": "https://jobs.ashbyhq.com/Gray%20Swan%20AI/c138b218-30c4-4d08-ba4a-0db4fb64eb38",
+   "site": "ashby",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 12:44 ET",
+   "applied_by": "Lever & Ashby Applier",
+   "reply_status": "Confirmation received",
+   "date": "2027-01-02"
+  },
   {
    "company": "Snap",
    "role": "Software Engineer, Specs Full Stack, Level 5",
@@ -1126,7 +1162,7 @@
    "status": "Submitted",
    "submitted_at": "2026-12-31 12:48 ET",
    "applied_by": "Lever & Ashby Applier",
-   "reply_status": "Confirmation received",
+   "reply_status": "Rejected",
    "date": "2026-12-31"
   },
   {
