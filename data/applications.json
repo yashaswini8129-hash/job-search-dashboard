@@ -1,6 +1,78 @@
 {
- "updated": "2027-01-02 10:08 ET",
+ "updated": "2027-01-02 10:35 ET",
  "applications": [
+  {
+   "company": "Snap",
+   "role": "Software Engineer, Specs Full Stack, Level 5",
+   "job_id": "R0047769",
+   "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Software-Engineer--Specs-Full-Stack--Level-5_R0047769-1",
+   "site": "Workday",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:18 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "Oracle",
+   "role": "Senior Application Solution Developer",
+   "job_id": "350933",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/350933",
+   "site": "Oracle Cloud (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:14 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "Oracle",
+   "role": "Platform Software Engineer 2",
+   "job_id": "349126",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/349126",
+   "site": "Oracle Cloud (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:13 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "Oracle",
+   "role": "Senior Engineer, OCI Object Storage",
+   "job_id": "353012",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353012",
+   "site": "Oracle Cloud (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:12 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "Oracle",
+   "role": "Core Infrastructure Engineer 2",
+   "job_id": "352951",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/352951",
+   "site": "Oracle Cloud (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:11 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
+  {
+   "company": "Oracle",
+   "role": "Senior Core Infrastructure Engineer",
+   "job_id": "353009",
+   "url": "https://careers.oracle.com/en/sites/jobsearch/job/353009",
+   "site": "Oracle Cloud (company career page)",
+   "status": "Submitted",
+   "submitted_at": "2027-01-02 10:09 ET",
+   "applied_by": "",
+   "reply_status": "",
+   "date": "2027-01-02"
+  },
   {
    "company": "EliseAI",
    "role": "Senior Software Engineer (Full Stack)",
